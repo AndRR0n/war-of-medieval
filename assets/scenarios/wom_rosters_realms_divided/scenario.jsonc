@@ -1,0 +1,5 @@
+{
+    "id": "wom_rosters_realms_divided",
+    "version": 1,
+    "extends": "assets/scenarios/grand_campaign/scenario.jsonc"
+}

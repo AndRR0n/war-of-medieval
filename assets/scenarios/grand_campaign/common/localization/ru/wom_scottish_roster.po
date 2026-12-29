@@ -1,0 +1,103 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "content.units.wom_scottish_roster_highland_rabble.Name"
+msgid "Highland Rabble"
+msgstr "Хайлендская чернь"
+
+msgctxt "content.units.wom_scottish_roster_highland_rabble.Description"
+msgid "A cheap and numerous levy of poorly armed clansmen. They are useful for numbers, pursuit and holding ground briefly, but should not be expected to win a prolonged fight."
+msgstr "Дешёвое и многочисленное ополчение плохо вооружённых горцев. Полезно численностью, преследованием и кратковременным удержанием позиции, но не способно выиграть затяжной бой."
+
+msgctxt "content.units.wom_scottish_roster_highland_pikemen.Name"
+msgid "Highland Pikemen"
+msgstr "Хайлендские пикинёры"
+
+msgctxt "content.units.wom_scottish_roster_highland_pikemen.Description"
+msgid "Clan warriors armed with long pikes. They lack armour and shields, relying on reach, aggression and numbers to break cavalry and hold the line."
+msgstr "Горские воины с длинными пиками. У них нет ни доспехов, ни щитов, поэтому они полагаются на длину оружия, натиск и численность, чтобы остановить кавалерию и удержать строй."
+
+msgctxt "content.units.wom_scottish_roster_noble_highland_archers.Name"
+msgid "Noble Highland Archers"
+msgstr "Знатные хайлендские лучники"
+
+msgctxt "content.units.wom_scottish_roster_noble_highland_archers.Description"
+msgid "Armoured clan archers of noble birth. They shoot with greater confidence, carry swords for melee and can survive far more punishment than common bowmen."
+msgstr "Бронированные горские лучники знатного происхождения. Они стреляют увереннее, несут мечи для ближнего боя и выдерживают гораздо больше ударов, чем простые лучники."
+
+msgctxt "content.units.wom_scottish_roster_highlanders.Name"
+msgid "Highlanders"
+msgstr "Хайлендеры"
+
+msgctxt "content.units.wom_scottish_roster_highlanders.Description"
+msgid "Fierce clan infantry armed with great two-handed axes. They charge eagerly and hit hard, but wear no armour and can be broken by a disciplined counterattack."
+msgstr "Свирепая горская пехота с большими двуручными топорами. Она яростно бросается в атаку и наносит тяжёлые удары, но не имеет доспехов и может быть сломлена дисциплинированной контратакой."
+
+msgctxt "content.units.wom_scottish_roster_highland_nobles.Name"
+msgid "Highland Nobles"
+msgstr "Хайлендская знать"
+
+msgctxt "content.units.wom_scottish_roster_highland_nobles.Description"
+msgid "Armoured clan nobles armed with heavy two-handed swords. They are aggressive shock infantry with excellent morale and strong attacks, but have no shields."
+msgstr "Бронированная горская знать с тяжёлыми двуручными мечами. Это агрессивная ударная пехота с отличным боевым духом и мощной атакой, но без щитов."
+
+msgctxt "content.units.wom_scottish_roster_border_horse.Name"
+msgid "Border Horse"
+msgstr "Пограничная конница"
+
+msgctxt "content.units.wom_scottish_roster_border_horse.Description"
+msgid "Light mounted spearmen from the border country. They are fast and numerous enough for scouting, flanking and pursuit, but cannot withstand heavy cavalry in a fair fight."
+msgstr "Лёгкие конные копейщики с пограничных земель. Они быстры и достаточно многочисленны для разведки, фланговых ударов и преследования, но не выдерживают боя с тяжёлой кавалерией."
+
+msgctxt "content.units.wom_scottish_roster_scots_pike_militia.Name"
+msgid "Scots Pike Militia"
+msgstr "Шотландские пикинёры-ополченцы"
+
+msgctxt "content.units.wom_scottish_roster_scots_pike_militia.Description"
+msgid "Town militia trained with long pikes. Their reach and numbers make them a useful early defence against cavalry, though their training, armour and morale are limited."
+msgstr "Городское ополчение, обученное обращению с длинными пиками. Длина пик и численность делают его полезной ранней защитой от кавалерии, хотя выучка, доспехи и боевой дух у этих воинов невысоки."
+
+msgctxt "content.units.wom_scottish_roster_noble_pikemen.Name"
+msgid "Noble Pikemen"
+msgstr "Знатные пикинёры"
+
+msgctxt "content.units.wom_scottish_roster_noble_pikemen.Description"
+msgid "Noble clan pikemen in heavy armour. Strong morale and good protection make them the finest Scottish pike formation, though they are expensive and slow to recruit."
+msgstr "Знатные горские пикинёры в тяжёлых доспехах. Высокий боевой дух и надёжная защита делают их лучшим шотландским пикинёрным отрядом, хотя они дороги и медленно набираются."
+
+msgctxt "content.units.wom_scottish_roster_highland_archers.Name"
+msgid "Highland Archers"
+msgstr "Хайлендские лучники"
+
+msgctxt "content.units.wom_scottish_roster_highland_archers.Description"
+msgid "Highland bowmen carrying swords and small shields for close defence. Their missiles are modest, but they can fight better than ordinary peasant archers."
+msgstr "Горские лучники с мечами и небольшими щитами для ближней защиты. Их стрельба скромна, но в рукопашной они заметно сильнее обычных крестьян-лучников."
+
+msgctxt "content.units.wom_scottish_roster_noble_swordsmen.Name"
+msgid "Noble Swordsmen"
+msgstr "Знатные мечники"
+
+msgctxt "content.units.wom_scottish_roster_noble_swordsmen.Description"
+msgid "Noble Scottish infantry with swords, large shields and heavy armour. They are resilient all-round heavy infantry and anchor a late Scottish battle line."
+msgstr "Знатная шотландская пехота с мечами, большими щитами и тяжёлыми доспехами. Это стойкая универсальная тяжёлая пехота, основа поздней шотландской боевой линии."
+
+msgctxt "content.units.wom_scottish_roster_mailed_knights.Name"
+msgid "Mailed Knights"
+msgstr "Кольчужные рыцари"
+
+msgctxt "content.units.wom_scottish_roster_mailed_knights.Description"
+msgid "Mounted men-at-arms with spears, swords and shields. They deliver a useful charge and can sustain a melee, making them dependable early heavy cavalry."
+msgstr "Конные латники с копьями, мечами и щитами. Они наносят хороший удар и способны продолжать ближний бой, оставаясь надёжной ранней тяжёлой кавалерией."
+
+msgctxt "content.units.wom_scottish_roster_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr "Феодальные рыцари"
+
+msgctxt "content.units.wom_scottish_roster_feudal_knights.Description"
+msgid "Feudal Knights are the mainstay of a lord's heavy cavalry: well armoured riders who charge with lances and fight on with swords. They are few in number, but their charge and morale can decide a battle."
+msgstr "Феодальные рыцари — основа тяжёлой конницы лорда: хорошо бронированные всадники, атакующие копьями и продолжающие бой мечами. Их немного, но их удар и стойкость могут решить исход битвы."

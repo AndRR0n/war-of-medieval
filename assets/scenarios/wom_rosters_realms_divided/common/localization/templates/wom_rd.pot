@@ -1,0 +1,342 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: War of Medieval 0.1.5\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.factions.wom_rd_champagne.Name"
+msgid "Champagne"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_champagne.Description"
+msgid "The county of Champagne, ruled from Troyes, guards the road between Paris and the imperial border; its fairs make it richer than many a kingdom."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_burgundy.Name"
+msgid "Burgundy"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_burgundy.Description"
+msgid "The duchy of Burgundy stretches from Dijon to the Jura, a rich vine-growing land between the French crown and the empire."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_brittany.Name"
+msgid "Brittany"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_brittany.Description"
+msgid "The Bretons keep their old Celtic customs on a rugged peninsula beyond the Loire, a realm that bows to the French crown only when it suits them."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_flanders.Name"
+msgid "Flanders"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_flanders.Description"
+msgid "The cloth towns of Bruges and Ghent make Flanders the wealthiest county in the west, though its count owes homage to the French crown and guards the Scheldt against the empire."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_aquitaine.Name"
+msgid "Aquitaine"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_aquitaine.Description"
+msgid "The dukes of Aquitaine hold the lands between the Loire and the Pyrenees, richer in wine and troubadours than in obedience to Paris."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_toulouse.Name"
+msgid "Toulouse"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_toulouse.Description"
+msgid "The counts of Toulouse rule the southern lands between the Garonne and the Mediterranean, the greatest of the French lordships and the most independent."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_normandy.Name"
+msgid "Normandy"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_normandy.Description"
+msgid "The duchy of Normandy, won by the descendants of Rollo, is the strongest bastion of the English kings on the continent."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_wessex.Name"
+msgid "Wessex"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_wessex.Description"
+msgid "The ancient heartland of the Anglo-Saxons, Wessex keeps its own earls and the old minsters of Winchester and Sherborne."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_northumbria.Name"
+msgid "Northumbria"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_northumbria.Description"
+msgid "Northumbria stretches from the Humber to the Tweed, a land of northern earls that still remembers the kingdom of York."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_galicia_portugal.Name"
+msgid "Galicia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_galicia_portugal.Description"
+msgid "The kingdom of Galicia guards the Atlantic corner of Spain, with Compostela and its pilgrim roads."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_toledo.Name"
+msgid "Toledo"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_toledo.Description"
+msgid "The Tagus March around Toledo is a frontier land, newly won from the Moors and settled by knights from all of Spain."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_croatia_slavonia.Name"
+msgid "Croatia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_croatia_slavonia.Description"
+msgid "Croatia and Slavonia, joined to the Hungarian crown by a personal union, keep their own ban and their own armies along the Adriatic."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_transylvania.Name"
+msgid "Transylvania"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_transylvania.Description"
+msgid "The voivodes of Transylvania guard the Carpathian passes for the Hungarian crown, a land of Szeklers, Saxons and Vlachs."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_tlemcen.Name"
+msgid "Tlemcen"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_tlemcen.Description"
+msgid "The Almoravid amirs of Tlemcen hold the central Maghreb, the granary and caravan gate of the west."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_seville.Name"
+msgid "Seville"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_seville.Description"
+msgid "Seville, the great city of the lower Guadalquivir, is the richest prize of al-Andalus and its governors answer to the Almoravid emir."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_cordoba.Name"
+msgid "Cordoba"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_cordoba.Description"
+msgid "Cordoba, the old Umayyad capital, lives on its memory and its fertile campina under the Almoravid governors."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_volhynia.Name"
+msgid "Volhynia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_volhynia.Description"
+msgid "Volhynia, with its towns of Vladimir and Lutsk, is the western gate of the Rurikid lands and a prize for every ambitious prince."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_chernigov.Name"
+msgid "Chernigov"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_chernigov.Description"
+msgid "The princes of Chernigov rule Severia and the upper Dnieper, old rivals of Kiev for the southern steppe."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_rostov_suzdal.Name"
+msgid "Rostov-Suzdal"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_rostov_suzdal.Description"
+msgid "In the forests of Zalesye the princes of Rostov and Suzdal build new towns and look to the Volga trade."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_novgorod.Name"
+msgid "Novgorod"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_novgorod.Description"
+msgid "The lordly republic of Novgorod rules the northern forests and the fur roads, its prince chosen and dismissed by the veche."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_provence.Name"
+msgid "Provence"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_provence.Description"
+msgid "The count of Provence guards the Mediterranean coast between the Rhone and the Alps, a land of Roman roads and busy ports."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_lower_lorraine.Name"
+msgid "Lower Lorraine"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_lower_lorraine.Description"
+msgid "The lower Rhine and the Scheldt estuary form a land of bickering lords and rich river towns at the western edge of the empire."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_bavaria.Name"
+msgid "Bavaria"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_bavaria.Description"
+msgid "The Bavarian duchy, with Regensburg and Salzburg, is the southern shield of the Empire against Hungary and Italy."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_swabia.Name"
+msgid "Swabia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_swabia.Description"
+msgid "Swabia, cradle of the Salian emperors, holds the mountain passes on the upper Rhine and the ambitions of its own great houses."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_saxony.Name"
+msgid "Saxony"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_saxony.Description"
+msgid "Saxony stretches from the Weser to the Elbe, and its lords choose a duke who is often a rival of the emperor himself."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_holstein.Name"
+msgid "Holstein"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_holstein.Description"
+msgid "Holstein lies between the Danish march and the lower Elbe, the gateway to the Baltic and the Norse world."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_bohemia.Name"
+msgid "Bohemia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_bohemia.Description"
+msgid "The Czechs of Bohemia answer to their own duke in Prague, a vassal of the emperor and never his humble servant."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_carinthia.Name"
+msgid "Carinthia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_carinthia.Description"
+msgid "Carinthia and Styria guard the eastern Alpine lands, the road to Italy and the Hungarian border."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_tuscany.Name"
+msgid "Tuscany"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_tuscany.Description"
+msgid "The Great Countess Matilda holds the towns and hill castles of Tuscany through her young consort Welf, the firmest ally of the Pope in the Investiture Conflict."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_genoa.Name"
+msgid "Genoa"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_genoa.Description"
+msgid "Genoa, wedged between the sea and the mountains of Liguria, lives by its galleys and its commerce with the east."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_bosnia.Name"
+msgid "Bosnia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_bosnia.Description"
+msgid "The banate of Bosnia lies in the rugged valleys west of Serbia, a land of local zhupans between Rome and Constantinople."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_serbia.Name"
+msgid "Serbia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_serbia.Description"
+msgid "The Serbian zhupan of Duklja and Dardania wrestles with the Roman emperor for the hills of the west."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_bulgaria.Name"
+msgid "Bulgaria"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_bulgaria.Description"
+msgid "Bulgaria, once an empire of its own, has been under Roman rule for a century but its boyars remember the tsars."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_macedonia.Name"
+msgid "Macedonia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_macedonia.Description"
+msgid "The theme of Macedonia around Thessalonica is the second city of the empire and its Balkan bulwark."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_hellas.Name"
+msgid "Hellas"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_hellas.Description"
+msgid "The themes of Hellas and the Peloponnese keep the old Greek lands for the empire, though pirates and Norman adventurers probe their coasts."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_crete.Name"
+msgid "Crete"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_crete.Description"
+msgid "Crete, the great island of the Aegean, guards the sea lanes between Constantinople, Egypt and Italy."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_cyprus.Name"
+msgid "Cyprus"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_cyprus.Description"
+msgid "Cyprus, with its forests and harbours, is the richest island theme of the empire and a tempting prize for the Franks."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_cherson.Name"
+msgid "Cherson"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_cherson.Description"
+msgid "Cherson in the Crimea is the empire's distant northern outpost, trading with Rus merchants and the steppe."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_nicaea.Name"
+msgid "Nicaea"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_nicaea.Description"
+msgid "Bithynia and the shores of the Propontis, ruled from Nicaea, guard the approach to Constantinople from the east."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_ionia.Name"
+msgid "Ionia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_ionia.Description"
+msgid "The rich Greek cities of western Anatolia, Smyrna and Ephesus, look across the Aegean from the theme of Ionia."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_lycia.Name"
+msgid "Lycia"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_lycia.Description"
+msgid "The southern coast of Asia Minor, from Lycia to Cilicia, is the empire's naval frontier against the Seljuk and Fatimid fleets."
+msgstr ""
+
+msgctxt "content.factions.wom_rd_trebizond.Name"
+msgid "Trebizond"
+msgstr ""
+
+msgctxt "content.factions.wom_rd_trebizond.Description"
+msgid "Trebizond, a Byzantine port on the Pontic coast, commands the road toward the Caucasus and stands as the empire's easternmost outpost."
+msgstr ""

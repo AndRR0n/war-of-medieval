@@ -1,0 +1,159 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: War of Medieval Irish Roster 0.1.5\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.units.wom_rosters_irish_rabble.Name"
+msgid "Rabble"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_rabble.Description"
+msgid "A mass of badly armed men with no armour. They can add numbers, absorb a charge or pursue broken troops, but they will not hold a formed enemy."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_slingers.Name"
+msgid "Slingers"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_slingers.Description"
+msgid "Cheap slingers using the archer template as a placeholder. Their many weak shots are useful for harassment and siege support, not for winning a missile duel."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_kerns.Name"
+msgid "Kerns"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_kerns.Description"
+msgid "Light Irish skirmishers with several short-range darts and a weak melee weapon. They thin the enemy, withdraw, and return to threaten flanks; they cannot stand in a sustained fight."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_horse_skirmisher.Name"
+msgid "Horse Skirmisher"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_horse_skirmisher.Description"
+msgid "A cheap mounted skirmisher with darts and almost no melee ability. Use him to provoke, screen and chase broken troops, never to charge formed infantry."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_hobelars.Name"
+msgid "Hobelars"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_hobelars.Description"
+msgid "Light cavalry with a spear and shield. They are the Gaelic answer to enemy archers and broken formations, not a heavy cavalry arm."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_galloglass.Name"
+msgid "Galloglass"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_galloglass.Description"
+msgid "Expensive armoured mercenaries with two-handed axes. They are a shock reserve, not a patient anvil, and should be committed where the enemy line is already wavering."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_clan_warriors.Name"
+msgid "Clan Warriors"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_clan_warriors.Description"
+msgid "Clan fighting men with small shields and swords. They are mobile, aggressive and better equipped than the levy, but still not a durable line unit."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_vikings.Name"
+msgid "Viking Mercenaries"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_vikings.Description"
+msgid "Very expensive armoured Norse mercenaries with shields and axes. They are the costly anvil of last resort: slow, stubborn and expensive to maintain."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_clan_archers.Name"
+msgid "Clan Archers"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_clan_archers.Description"
+msgid "Clan bowmen with a small shield and sword for close defence. They provide the roster's sustained archery, but cannot match professional English longbowmen."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_pikemen.Name"
+msgid "Irish Pikemen"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_pikemen.Description"
+msgid "Clan troops trained with long pikes. Their reach is a useful answer to cavalry, but they are lightly protected and not a veteran pike block."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_light_cavalry_javelins.Name"
+msgid "Light Cavalry with Javelins"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_light_cavalry_javelins.Description"
+msgid "Fast light cavalry with a larger supply of darts, a shield and a spear. They can wear down a target at range and then chase archers, but cannot break a formed line."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_crossbowmen.Name"
+msgid "Irish Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_crossbowmen.Description"
+msgid "The clan's limited crossbow adaptation. Their bolts punish armour, but they are slow to reload, poorly trained and not an elite missile corps."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_clan_nobles.Name"
+msgid "Clan Nobles"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_clan_nobles.Description"
+msgid "Noble clan warriors in medium armour with swords and shields. They are a frontal hammer with high attack, not a defensive anvil; prolonged melee and missiles are dangerous to them."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_fianna.Name"
+msgid "Fianna"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_fianna.Description"
+msgid "Elite skirmishers in low-medium armour with a two-handed axe. One short volley, then a fast flank charge: they are shock troops, not a line, and cannot survive a prolonged fight."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_red_branch.Name"
+msgid "Red Branch"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_red_branch.Description"
+msgid "Sworn champions of the chief's household, carrying great axes and little armour. They strike hard and fast and will not break easily, but arrows and a steady line will wear them down."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_alban_archers.Name"
+msgid "Alban Archers"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_alban_archers.Description"
+msgid "Bowmen of the northern kindreds with a steady aim and a round shield for close defence. They shoot well enough to stiffen a line at range, but wear no armour and should not be left in melee."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_alban_pikemen.Name"
+msgid "Alban Pikemen"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_alban_pikemen.Description"
+msgid "Northern clansmen trained to fight with the long pike. Their reach helps against cavalry and armoured foot, but they are lightly protected and less drilled than the veterans of the south."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_dal_cais.Name"
+msgid "Dál Cais"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_dal_cais.Description"
+msgid "The chosen swordsmen of the Dál Cais, armed with sword and tall shield and armoured in mail. They are the strongest foot in Munster: a steady anvil and a hard-hitting line."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_marines.Name"
+msgid "Marines"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_irish_marines.Description"
+msgid "Port axemen and ship-board fighters with a sturdy shield and a hand axe. They can hold a foothold or storm a beach, but their armour is light and trained men-at-arms will beat them."
+msgstr ""
+

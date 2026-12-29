@@ -1,0 +1,103 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "content.units.wom_english_roster_peasants.Name"
+msgid "Peasants"
+msgstr "Крестьяне"
+
+msgctxt "content.units.wom_english_roster_peasants.Description"
+msgid "A large and cheap levy armed with whatever tools and weapons they could find, but with no shields or armour. Better at holding ground for a short while than at winning a drawn-out melee."
+msgstr "Многочисленное и дешёвое ополчение с чем попало — вилами и перекованным инструментом, но без щитов и доспехов. Способно ненадолго сдержать врага, но не выдерживает долгого рукопашного боя."
+
+msgctxt "content.units.wom_english_roster_peasant_archers.Name"
+msgid "Peasant Archers"
+msgstr "Крестьяне-лучники"
+
+msgctxt "content.units.wom_english_roster_peasant_archers.Description"
+msgid "Inexpensive bowmen with little protection and weak melee weapons. Their arrows are effective against lightly armoured targets."
+msgstr "Недорогие лучники со слабой защитой и оружием ближнего боя. Их стрелы наиболее эффективны против легкобронированных целей."
+
+msgctxt "content.units.wom_english_roster_heavy_billmen.Name"
+msgid "Heavy Billmen"
+msgstr "Тяжёлые гизармщики"
+
+msgctxt "content.units.wom_english_roster_heavy_billmen.Description"
+msgid "Experienced billmen in heavy armour. Their weapons pierce armour and their protection allows a prolonged fight, but they still carry no shields."
+msgstr "Опытные гизармщики в тяжёлых доспехах. Их оружие пробивает броню, а доспехи позволяют долго сражаться, однако щитов у них по-прежнему нет."
+
+msgctxt "content.units.wom_english_roster_sherwood_archers.Name"
+msgid "Sherwood Archers"
+msgstr "Шервудские лучники"
+
+msgctxt "content.units.wom_english_roster_sherwood_archers.Description"
+msgid "A small elite company of exceptionally accurate and enduring archers. Their bows and swords are deadly, but they wear no armour and carry no shields."
+msgstr "Небольшой элитный отряд исключительно метких и выносливых лучников. Их луки и мечи смертоносны, но ни доспехов, ни щитов у них нет."
+
+msgctxt "content.units.wom_english_roster_hobilars.Name"
+msgid "Hobilars"
+msgstr "Гобелары"
+
+msgctxt "content.units.wom_english_roster_hobilars.Description"
+msgid "Light mounted spearmen for scouting, flanking and pursuit. They are numerous and mobile, but lack shields and heavy armour."
+msgstr "Лёгкие конные копейщики для разведки, фланговых ударов и преследования. Многочисленны и подвижны, но не имеют ни щитов, ни тяжёлых доспехов."
+
+msgctxt "content.units.wom_english_roster_demi_lancers.Name"
+msgid "Demi Lancers"
+msgstr "Демилансары"
+
+msgctxt "content.units.wom_english_roster_demi_lancers.Description"
+msgid "Professional lancers with extremely powerful attacks and strong swords. They fight without shields, relying on armour, aggression and high morale."
+msgstr "Профессиональные копейщики с исключительно мощной атакой и тяжёлыми мечами. Сражаются без щитов, полагаясь на доспехи, натиск и высокий боевой дух."
+
+msgctxt "content.units.wom_english_roster_levy_spearmen.Name"
+msgid "Levy Spearmen"
+msgstr "Ополченцы с копьями"
+
+msgctxt "content.units.wom_english_roster_levy_spearmen.Description"
+msgid "Dependable spearmen with large shields, suitable for holding a line against cavalry and protecting more vulnerable troops."
+msgstr "Надёжные копейщики с большими щитами. Способны удерживать строй против кавалерии и прикрывать более уязвимые отряды."
+
+msgctxt "content.units.wom_english_roster_billmen.Name"
+msgid "Billmen"
+msgstr "Гизармщики"
+
+msgctxt "content.units.wom_english_roster_billmen.Description"
+msgid "Trained infantry whose heavy bills are effective against cavalry and armour. Without shields they need protection from sustained missile fire."
+msgstr "Обученная пехота с тяжёлыми гизармами, эффективными против кавалерии и доспехов. Без щитов этим воинам нужна защита от продолжительного обстрела."
+
+msgctxt "content.units.wom_english_roster_knights_on_foot.Name"
+msgid "Knights on Foot"
+msgstr "Рыцари-пехотинцы"
+
+msgctxt "content.units.wom_english_roster_knights_on_foot.Description"
+msgid "Dismounted English knights fighting on foot with poleaxes. Heavily armoured and skilled, they can break almost any infantry line, but they are expensive and carry no shields."
+msgstr "Спешенные английские рыцари, сражающиеся в пешем строю с полэксами. Тяжёлая броня и высокое мастерство позволяют им сломать любую линию пехоты, но они дороги и не имеют щитов."
+
+msgctxt "content.units.wom_english_roster_longbowmen.Name"
+msgid "Longbowmen"
+msgstr "Лучники с длинными луками"
+
+msgctxt "content.units.wom_english_roster_longbowmen.Description"
+msgid "Fast-shooting archers whose bodkin arrows pierce armour. Their maces are also useful in melee, though they should not be left unsupported."
+msgstr "Скорострельные лучники с бронебойными наконечниками стрел. В рукопашной пригодятся и их булавы, однако оставлять этих воинов без поддержки не стоит."
+
+msgctxt "content.units.wom_english_roster_mailed_knights.Name"
+msgid "Mailed Knights"
+msgstr "Кольчужные рыцари"
+
+msgctxt "content.units.wom_english_roster_mailed_knights.Description"
+msgid "Mounted men-at-arms with spears, swords and shields. Fast and steady heavy cavalry suited to flanking attacks and sustained melee."
+msgstr "Конные латники с копьями, мечами и щитами. Быстрая и стойкая тяжёлая кавалерия для фланговых ударов и продолжительного ближнего боя."
+
+msgctxt "content.units.wom_english_roster_english_knights.Name"
+msgid "English Knights"
+msgstr "Английские рыцари"
+
+msgctxt "content.units.wom_english_roster_english_knights.Description"
+msgid "Elite noble cavalry with a devastating lance charge and armour-piercing maces. Their armour is superb, but they are few and tire faster than mailed knights."
+msgstr "Элитная знатная кавалерия с сокрушительной атакой на пиках и бронебойными булавами. Доспехи великолепны, но таких воинов мало, и они устают быстрее кольчужных рыцарей."

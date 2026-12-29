@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: War of Medieval English Roster 0.1.5\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.units.wom_english_roster_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_peasants.Description"
+msgid "A large and cheap levy armed with whatever tools and weapons they could find, but with no shields or armour. Better at holding ground for a short while than at winning a drawn-out melee."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_peasant_archers.Name"
+msgid "Peasant Archers"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_peasant_archers.Description"
+msgid "Inexpensive bowmen with little protection and weak melee weapons. Their arrows are effective against lightly armoured targets."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_heavy_billmen.Name"
+msgid "Heavy Billmen"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_heavy_billmen.Description"
+msgid "Experienced billmen in heavy armour. Their weapons pierce armour and their protection allows a prolonged fight, but they still carry no shields."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_sherwood_archers.Name"
+msgid "Sherwood Archers"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_sherwood_archers.Description"
+msgid "A small elite company of exceptionally accurate and enduring archers. Their bows and swords are deadly, but they wear no armour and carry no shields."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_hobilars.Name"
+msgid "Hobilars"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_hobilars.Description"
+msgid "Light mounted spearmen for scouting, flanking and pursuit. They are numerous and mobile, but lack shields and heavy armour."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_demi_lancers.Name"
+msgid "Demi Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_demi_lancers.Description"
+msgid "Professional lancers with extremely powerful attacks and strong swords. They fight without shields, relying on armour, aggression and high morale."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_levy_spearmen.Name"
+msgid "Levy Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_levy_spearmen.Description"
+msgid "Dependable spearmen with large shields, suitable for holding a line against cavalry and protecting more vulnerable troops."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_billmen.Name"
+msgid "Billmen"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_billmen.Description"
+msgid "Trained infantry whose heavy bills are effective against cavalry and armour. Without shields they need protection from sustained missile fire."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_knights_on_foot.Name"
+msgid "Knights on Foot"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_knights_on_foot.Description"
+msgid "Dismounted English knights fighting on foot with poleaxes. Heavily armoured and skilled, they can break almost any infantry line, but they are expensive and carry no shields."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_longbowmen.Name"
+msgid "Longbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_longbowmen.Description"
+msgid "Fast-shooting archers whose bodkin arrows pierce armour. Their maces are also useful in melee, though they should not be left unsupported."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_mailed_knights.Name"
+msgid "Mailed Knights"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_mailed_knights.Description"
+msgid "Mounted men-at-arms with spears, swords and shields. Fast and steady heavy cavalry suited to flanking attacks and sustained melee."
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_english_knights.Name"
+msgid "English Knights"
+msgstr ""
+
+msgctxt "content.units.wom_english_roster_english_knights.Description"
+msgid "Elite noble cavalry with a devastating lance charge and armour-piercing maces. Their armour is superb, but they are few and tire faster than mailed knights."
+msgstr ""

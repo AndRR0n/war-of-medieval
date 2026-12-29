@@ -1,0 +1,1060 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: War of Medieval Buildings 0.1.5\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "content.buildings.wom_muster_ground.Name"
+msgid "Muster Ground"
+msgstr ""
+
+msgctxt "content.buildings.wom_muster_ground.Description"
+msgid "A stretch of open ground where levies are collected and given a spear. Any man who can walk and carry a weapon will do for a start."
+msgstr ""
+
+msgctxt "content.buildings.wom_garrison_hall.Name"
+msgid "Garrison Hall"
+msgstr ""
+
+msgctxt "content.buildings.wom_garrison_hall.Description"
+msgid "Permanent barracks where raw recruits are put through their paces by a veteran sergeant."
+msgstr ""
+
+msgctxt "content.buildings.wom_drill_yard.Name"
+msgid "Drill Yard"
+msgstr ""
+
+msgctxt "content.buildings.wom_drill_yard.Description"
+msgid "A yard where companies practise moving and fighting in step, so that a battle line holds together once the fighting starts."
+msgstr ""
+
+msgctxt "content.buildings.wom_barracks.Name"
+msgid "Barracks"
+msgstr ""
+
+msgctxt "content.buildings.wom_barracks.Description"
+msgid "A complete garrison complex with its own drill ground, armourers' shops and veteran instructors."
+msgstr ""
+
+msgctxt "content.buildings.wom_armoury.Name"
+msgid "Armoury"
+msgstr ""
+
+msgctxt "content.buildings.wom_armoury.Description"
+msgid "A royal armoury where the best men are equipped and trained for the heaviest fighting."
+msgstr ""
+
+msgctxt "content.buildings.wom_bowyers_hut.Name"
+msgid "Bowyer's Hut"
+msgstr ""
+
+msgctxt "content.buildings.wom_bowyers_hut.Description"
+msgid "A hut where yew staves are shaped into bows and peasants learn to shoot."
+msgstr ""
+
+msgctxt "content.buildings.wom_practice_butts.Name"
+msgid "Practice Butts"
+msgstr ""
+
+msgctxt "content.buildings.wom_practice_butts.Description"
+msgid "Straw butts and a measured range where archers keep their eye in."
+msgstr ""
+
+msgctxt "content.buildings.wom_archery_range.Name"
+msgid "Archery Range"
+msgstr ""
+
+msgctxt "content.buildings.wom_archery_range.Description"
+msgid "A proper shooting ground where companies of bowmen and crossbowmen practise side by side."
+msgstr ""
+
+msgctxt "content.buildings.wom_marksman_range.Name"
+msgid "Marksman's Range"
+msgstr ""
+
+msgctxt "content.buildings.wom_marksman_range.Description"
+msgid "A long range with stout targets where only the finest marksmen pass muster."
+msgstr ""
+
+msgctxt "content.buildings.wom_stables.Name"
+msgid "Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_stables.Description"
+msgid "Paddocks and a few mounts for scouts and light riders."
+msgstr ""
+
+msgctxt "content.buildings.wom_knights_stables.Name"
+msgid "Knight's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_knights_stables.Description"
+msgid "Good warhorses, saddlery and a yard for mounted retainers."
+msgstr ""
+
+msgctxt "content.buildings.wom_barons_stables.Name"
+msgid "Baron's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_barons_stables.Description"
+msgid "A great stable where heavy horses are bred and armoured riders trained."
+msgstr ""
+
+msgctxt "content.buildings.wom_earls_stables.Name"
+msgid "Earl's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_earls_stables.Description"
+msgid "A stud of the best bloodlines, serving a whole retinue of knights."
+msgstr ""
+
+msgctxt "content.buildings.wom_kings_stables.Name"
+msgid "King's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_kings_stables.Description"
+msgid "The royal stud: every warhorse in the realm answers to it."
+msgstr ""
+
+msgctxt "content.buildings.wom_buaile.Name"
+msgid "Buaile"
+msgstr ""
+
+msgctxt "content.buildings.wom_buaile.Description"
+msgid "Summer pasture where the clan's small horses graze and riders learn to skirmish from the saddle."
+msgstr ""
+
+msgctxt "content.buildings.wom_marcach.Name"
+msgid "Marcach"
+msgstr ""
+
+msgctxt "content.buildings.wom_marcach.Description"
+msgid "Breeding runs for fast, hardy horses and a ground where riders hunt down enemy archers."
+msgstr ""
+
+msgctxt "content.buildings.wom_rian.Name"
+msgid "Rian"
+msgstr ""
+
+msgctxt "content.buildings.wom_rian.Description"
+msgid "A great horse enclosure for mounted javelinmen, who can sting and then run down a broken foe."
+msgstr ""
+
+msgctxt "content.buildings.wom_buanacht.Name"
+msgid "Buanacht"
+msgstr ""
+
+msgctxt "content.buildings.wom_buanacht.Description"
+msgid "The right of billeting: the chief keeps a household of fighting men, fed from the land."
+msgstr ""
+
+msgctxt "content.buildings.wom_rath.Name"
+msgid "Ráth"
+msgstr ""
+
+msgctxt "content.buildings.wom_rath.Description"
+msgid "A ringfort of earth and timber: the chief's household, his cattle and the levy gather behind its bank."
+msgstr ""
+
+msgctxt "content.buildings.wom_dun.Name"
+msgid "Dún"
+msgstr ""
+
+msgctxt "content.buildings.wom_dun.Description"
+msgid "A stronger hill or promontory fort where the clan's fighting men can muster and hold ground."
+msgstr ""
+
+msgctxt "content.buildings.wom_cashel.Name"
+msgid "Cashel"
+msgstr ""
+
+msgctxt "content.buildings.wom_cashel.Description"
+msgid "A stone fortress of the kings, whose walls shelter the clan elite and their reputation."
+msgstr ""
+
+msgctxt "content.buildings.wom_caislean.Name"
+msgid "Caisleán"
+msgstr ""
+
+msgctxt "content.buildings.wom_caislean.Description"
+msgid "A great stone castle of the kings, raised to hold a whole province and overawe its clans."
+msgstr ""
+
+msgctxt "content.buildings.wom_clachan.Name"
+msgid "Clachan"
+msgstr ""
+
+msgctxt "content.buildings.wom_clachan.Description"
+msgid "A cluster of dwellings around a shared yard where the free clansmen live and work the land."
+msgstr ""
+
+msgctxt "content.buildings.wom_boaire.Name"
+msgid "Bóaire"
+msgstr ""
+
+msgctxt "content.buildings.wom_boaire.Description"
+msgid "The holding of a free man with cattle, who owes service in the clan's battle line and its pike hedge."
+msgstr ""
+
+msgctxt "content.buildings.wom_baile_mor.Name"
+msgid "Baile Mór"
+msgstr ""
+
+msgctxt "content.buildings.wom_baile_mor.Description"
+msgid "A wealthy townland of many clachans, whose surplus feeds the chief's hall and the chosen band."
+msgstr ""
+
+msgctxt "content.buildings.wom_oenach.Name"
+msgid "Óenach"
+msgstr ""
+
+msgctxt "content.buildings.wom_oenach.Description"
+msgid "A seasonal gathering with trading, games and contests of sling and bow."
+msgstr ""
+
+msgctxt "content.buildings.wom_aonach.Name"
+msgid "Aonach"
+msgstr ""
+
+msgctxt "content.buildings.wom_aonach.Description"
+msgid "A greater fair where clansmen trade cattle and hides and the best bowmen of the province are known."
+msgstr ""
+
+msgctxt "content.buildings.wom_aonach_mor.Name"
+msgid "Aonach Mór"
+msgstr ""
+
+msgctxt "content.buildings.wom_aonach_mor.Description"
+msgid "The great assembly of the province, where foreign crossbowmen and their weapons are hired."
+msgstr ""
+
+msgctxt "content.buildings.wom_longphort.Name"
+msgid "Longphort"
+msgstr ""
+
+msgctxt "content.buildings.wom_longphort.Description"
+msgid "A fortified haven of the Northmen, where ships dock, goods are landed and Viking mercenaries take service."
+msgstr ""
+
+msgctxt "content.buildings.wom_cuan.Name"
+msgid "Cuan"
+msgstr ""
+
+msgctxt "content.buildings.wom_cuan.Description"
+msgid "A deep harbour with quays and warehouses. Irish Sea shipping thrives here, and bigger vessels are fitted out at its yards."
+msgstr ""
+
+msgctxt "content.buildings.wom_cosan.Name"
+msgid "Cosán"
+msgstr ""
+
+msgctxt "content.buildings.wom_cosan.Description"
+msgid "A beaten track of earth and gravel linking the clan's raths and clachans; armies move faster along it."
+msgstr ""
+
+msgctxt "content.buildings.wom_bothar.Name"
+msgid "Bóthar"
+msgstr ""
+
+msgctxt "content.buildings.wom_bothar.Description"
+msgid "A properly made road of timber and stone causeways across the bogs, carrying cattle, trade and messengers."
+msgstr ""
+
+msgctxt "content.buildings.wom_tobar.Name"
+msgid "Tobar"
+msgstr ""
+
+msgctxt "content.buildings.wom_tobar.Description"
+msgid "A venerated well where the sick drink and are tended, and the clan swears its oaths."
+msgstr ""
+
+msgctxt "content.buildings.wom_fuaran.Name"
+msgid "Fuarán"
+msgstr ""
+
+msgctxt "content.buildings.wom_fuaran.Description"
+msgid "A spring famed for its cures, visited by the sick from many tuaths; they are housed and tended beside it."
+msgstr ""
+
+msgctxt "content.buildings.wom_scoil_filidh.Name"
+msgid "Scoil Filidh"
+msgstr ""
+
+msgctxt "content.buildings.wom_scoil_filidh.Description"
+msgid "A school of poets and law-keepers, whose verses settle disputes and preserve the clan's name."
+msgstr ""
+
+msgctxt "content.buildings.wom_ollamh.Name"
+msgid "Ollamh"
+msgstr ""
+
+msgctxt "content.buildings.wom_ollamh.Description"
+msgid "The seat of a master poet, whose word is law among the clans."
+msgstr ""
+
+msgctxt "content.buildings.wom_tigh_osta.Name"
+msgid "Tigh Ósta"
+msgstr ""
+
+msgctxt "content.buildings.wom_tigh_osta.Description"
+msgid "A wayside house of hospitality where the clan's feasts are held, poets sing and travellers are lodged."
+msgstr ""
+
+msgctxt "content.buildings.wom_gobhann.Name"
+msgid "Gobhann"
+msgstr ""
+
+msgctxt "content.buildings.wom_gobhann.Description"
+msgid "A smithy where iron is worked into mail and harness, so that the chief's household can be armed in full."
+msgstr ""
+
+msgctxt "content.buildings.wom_gallan.Name"
+msgid "Gallán"
+msgstr ""
+
+msgctxt "content.buildings.wom_gallan.Description"
+msgid "A standing stone of the old faith, where the clan swears oaths and leaves offerings."
+msgstr ""
+
+msgctxt "content.buildings.wom_nemed.Name"
+msgid "Nemed"
+msgstr ""
+
+msgctxt "content.buildings.wom_nemed.Description"
+msgid "A sacred grove where the druids keep the old faith and the law of the clan."
+msgstr ""
+
+msgctxt "content.buildings.wom_garrison_hall_f1.Name"
+msgid "Garrison Hall"
+msgstr ""
+
+msgctxt "content.buildings.wom_garrison_hall_f1.Description"
+msgid "Permanent barracks where raw recruits are put through their paces by a veteran sergeant."
+msgstr ""
+
+msgctxt "content.buildings.wom_drill_yard_f1.Name"
+msgid "Drill Yard"
+msgstr ""
+
+msgctxt "content.buildings.wom_drill_yard_f1.Description"
+msgid "A yard where companies practise moving and fighting in step, so that a battle line holds together once the fighting starts."
+msgstr ""
+
+msgctxt "content.buildings.wom_barracks_f1.Name"
+msgid "Barracks"
+msgstr ""
+
+msgctxt "content.buildings.wom_barracks_f1.Description"
+msgid "A complete garrison complex with its own drill ground, armourers' shops and veteran instructors."
+msgstr ""
+
+msgctxt "content.buildings.wom_armoury_f1.Name"
+msgid "Armoury"
+msgstr ""
+
+msgctxt "content.buildings.wom_armoury_f1.Description"
+msgid "A royal armoury where the best men are equipped and trained for the heaviest fighting."
+msgstr ""
+
+msgctxt "content.buildings.wom_drill_yard_f2.Name"
+msgid "Drill Yard"
+msgstr ""
+
+msgctxt "content.buildings.wom_drill_yard_f2.Description"
+msgid "A yard where companies practise moving and fighting in step, so that a battle line holds together once the fighting starts."
+msgstr ""
+
+msgctxt "content.buildings.wom_barracks_f2.Name"
+msgid "Barracks"
+msgstr ""
+
+msgctxt "content.buildings.wom_barracks_f2.Description"
+msgid "A complete garrison complex with its own drill ground, armourers' shops and veteran instructors."
+msgstr ""
+
+msgctxt "content.buildings.wom_armoury_f2.Name"
+msgid "Armoury"
+msgstr ""
+
+msgctxt "content.buildings.wom_armoury_f2.Description"
+msgid "A royal armoury where the best men are equipped and trained for the heaviest fighting."
+msgstr ""
+
+msgctxt "content.buildings.wom_practice_butts_f1.Name"
+msgid "Practice Butts"
+msgstr ""
+
+msgctxt "content.buildings.wom_practice_butts_f1.Description"
+msgid "Straw butts and a measured range where archers keep their eye in."
+msgstr ""
+
+msgctxt "content.buildings.wom_archery_range_f1.Name"
+msgid "Archery Range"
+msgstr ""
+
+msgctxt "content.buildings.wom_archery_range_f1.Description"
+msgid "A proper shooting ground where companies of bowmen and crossbowmen practise side by side."
+msgstr ""
+
+msgctxt "content.buildings.wom_marksman_range_f1.Name"
+msgid "Marksman's Range"
+msgstr ""
+
+msgctxt "content.buildings.wom_marksman_range_f1.Description"
+msgid "A long range with stout targets where only the finest marksmen pass muster."
+msgstr ""
+
+msgctxt "content.buildings.wom_archery_range_f2.Name"
+msgid "Archery Range"
+msgstr ""
+
+msgctxt "content.buildings.wom_archery_range_f2.Description"
+msgid "A proper shooting ground where companies of bowmen and crossbowmen practise side by side."
+msgstr ""
+
+msgctxt "content.buildings.wom_marksman_range_f2.Name"
+msgid "Marksman's Range"
+msgstr ""
+
+msgctxt "content.buildings.wom_marksman_range_f2.Description"
+msgid "A long range with stout targets where only the finest marksmen pass muster."
+msgstr ""
+
+msgctxt "content.buildings.wom_knights_stables_f1.Name"
+msgid "Knight's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_knights_stables_f1.Description"
+msgid "Good warhorses, saddlery and a yard for mounted retainers."
+msgstr ""
+
+msgctxt "content.buildings.wom_barons_stables_f1.Name"
+msgid "Baron's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_barons_stables_f1.Description"
+msgid "A great stable where heavy horses are bred and armoured riders trained."
+msgstr ""
+
+msgctxt "content.buildings.wom_earls_stables_f1.Name"
+msgid "Earl's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_earls_stables_f1.Description"
+msgid "A stud of the best bloodlines, serving a whole retinue of knights."
+msgstr ""
+
+msgctxt "content.buildings.wom_kings_stables_f1.Name"
+msgid "King's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_kings_stables_f1.Description"
+msgid "The royal stud: every warhorse in the realm answers to it."
+msgstr ""
+
+msgctxt "content.buildings.wom_barons_stables_f2.Name"
+msgid "Baron's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_barons_stables_f2.Description"
+msgid "A great stable where heavy horses are bred and armoured riders trained."
+msgstr ""
+
+msgctxt "content.buildings.wom_earls_stables_f2.Name"
+msgid "Earl's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_earls_stables_f2.Description"
+msgid "A stud of the best bloodlines, serving a whole retinue of knights."
+msgstr ""
+
+msgctxt "content.buildings.wom_kings_stables_f2.Name"
+msgid "King's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_kings_stables_f2.Description"
+msgid "The royal stud: every warhorse in the realm answers to it."
+msgstr ""
+
+msgctxt "content.buildings.wom_earls_stables_f3.Name"
+msgid "Earl's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_earls_stables_f3.Description"
+msgid "A stud of the best bloodlines, serving a whole retinue of knights."
+msgstr ""
+
+msgctxt "content.buildings.wom_kings_stables_f3.Name"
+msgid "King's Stables"
+msgstr ""
+
+msgctxt "content.buildings.wom_kings_stables_f3.Description"
+msgid "The royal stud: every warhorse in the realm answers to it."
+msgstr ""
+
+msgctxt "content.buildings.wom_motte_and_bailey.Name"
+msgid "Motte and Bailey"
+msgstr ""
+
+msgctxt "content.buildings.wom_motte_and_bailey.Description"
+msgid "A timber tower on an artificial mound with a palisaded yard beside it. Cheap and quick to build, it can keep a district under control."
+msgstr ""
+
+msgctxt "content.buildings.wom_castle.Name"
+msgid "Castle"
+msgstr ""
+
+msgctxt "content.buildings.wom_castle.Description"
+msgid "A stone castle with strong walls and towers. It shelters the garrison, stores grain for a siege and commands the surrounding land."
+msgstr ""
+
+msgctxt "content.buildings.wom_fortress.Name"
+msgid "Fortress"
+msgstr ""
+
+msgctxt "content.buildings.wom_fortress.Description"
+msgid "A strong stone fortress with thick walls and broad towers. Attackers will think twice before they lay siege to it."
+msgstr ""
+
+msgctxt "content.buildings.wom_citadel.Name"
+msgid "Citadel"
+msgstr ""
+
+msgctxt "content.buildings.wom_citadel.Description"
+msgid "A great fortress of several rings of walls. Even a large army will need months to break it."
+msgstr ""
+
+msgctxt "content.buildings.wom_dirt_roads.Name"
+msgid "Dirt Roads"
+msgstr ""
+
+msgctxt "content.buildings.wom_dirt_roads.Description"
+msgid "Cleared and rolled earth roads link the villages to the town. Carts move faster and trade picks up."
+msgstr ""
+
+msgctxt "content.buildings.wom_paved_roads.Name"
+msgid "Paved Roads"
+msgstr ""
+
+msgctxt "content.buildings.wom_paved_roads.Description"
+msgid "Roads metalled with stone, firm underfoot whatever the weather, so that carts and columns travel faster all year round."
+msgstr ""
+
+msgctxt "content.buildings.wom_highways.Name"
+msgid "Highways"
+msgstr ""
+
+msgctxt "content.buildings.wom_highways.Description"
+msgid "Roads of gravel and stone laid down in courses, bedded high so that mud and snow cannot stop them. Soldiers march quicker and royal couriers ride through the night."
+msgstr ""
+
+msgctxt "content.buildings.wom_royal_highways.Name"
+msgid "Royal Highways"
+msgstr ""
+
+msgctxt "content.buildings.wom_royal_highways.Description"
+msgid "Cobbled roads paid for out of the royal treasury and patrolled by the king's officers, so that travellers pass in safety."
+msgstr ""
+
+msgctxt "content.buildings.wom_port.Name"
+msgid "Port"
+msgstr ""
+
+msgctxt "content.buildings.wom_port.Description"
+msgid "A sheltered harbour with wharves and cranes. Sea-borne goods unload here, and the town prospers with every ship that calls."
+msgstr ""
+
+msgctxt "content.buildings.wom_shipwright.Name"
+msgid "Shipwright"
+msgstr ""
+
+msgctxt "content.buildings.wom_shipwright.Description"
+msgid "A shipyard with slipways and seasoned timber where warships and merchantmen are built."
+msgstr ""
+
+msgctxt "content.buildings.wom_dockyard.Name"
+msgid "Dockyard"
+msgstr ""
+
+msgctxt "content.buildings.wom_dockyard.Description"
+msgid "A deep-water dockyard where larger ships are built and repaired and cargoes are stored in secure warehouses."
+msgstr ""
+
+msgctxt "content.buildings.wom_land_clearance.Name"
+msgid "Land Clearance"
+msgstr ""
+
+msgctxt "content.buildings.wom_land_clearance.Description"
+msgid "Woods are felled and the first fields are ploughed. The village can now feed itself and begin to grow."
+msgstr ""
+
+msgctxt "content.buildings.wom_communal_farming.Name"
+msgid "Communal Farming"
+msgstr ""
+
+msgctxt "content.buildings.wom_communal_farming.Description"
+msgid "The villagers share ploughs, pasture and labour, so more land is worked and the harvest grows."
+msgstr ""
+
+msgctxt "content.buildings.wom_crop_rotation.Name"
+msgid "Crop Rotation"
+msgstr ""
+
+msgctxt "content.buildings.wom_crop_rotation.Description"
+msgid "Fields are planted with different crops in turn so the soil keeps its strength and yields more every year."
+msgstr ""
+
+msgctxt "content.buildings.wom_irrigation.Name"
+msgid "Irrigation"
+msgstr ""
+
+msgctxt "content.buildings.wom_irrigation.Description"
+msgid "Dug channels carry water from the river to the fields, so that the soil yields far more than before."
+msgstr ""
+
+msgctxt "content.buildings.wom_royal_estates.Name"
+msgid "Royal Estates"
+msgstr ""
+
+msgctxt "content.buildings.wom_royal_estates.Description"
+msgid "Lands held directly by the king and worked by his tenants. Grain and cattle from them go straight into the royal granaries."
+msgstr ""
+
+msgctxt "content.buildings.wom_grain_exchange.Name"
+msgid "Grain Exchange"
+msgstr ""
+
+msgctxt "content.buildings.wom_grain_exchange.Description"
+msgid "A place where farmers sell surplus corn and cattle, so that a steady food trade takes root in the town."
+msgstr ""
+
+msgctxt "content.buildings.wom_market.Name"
+msgid "Market"
+msgstr ""
+
+msgctxt "content.buildings.wom_market.Description"
+msgid "A market square policed by the town, where farmers and craftsmen bring their goods for sale without fear of cheats."
+msgstr ""
+
+msgctxt "content.buildings.wom_fairground.Name"
+msgid "Fairground"
+msgstr ""
+
+msgctxt "content.buildings.wom_fairground.Description"
+msgid "A wide square given over to seasonal fairs, where farmers, pedlars and foreign merchants meet and trade."
+msgstr ""
+
+msgctxt "content.buildings.wom_great_market.Name"
+msgid "Great Market"
+msgstr ""
+
+msgctxt "content.buildings.wom_great_market.Description"
+msgid "A large covered market where goods from many lands are bought and sold. The town's wealth grows with every caravan."
+msgstr ""
+
+msgctxt "content.buildings.wom_merchants_quarter.Name"
+msgid "Merchants' Quarter"
+msgstr ""
+
+msgctxt "content.buildings.wom_merchants_quarter.Description"
+msgid "A whole quarter of warehouses, counting houses and fine shops where the great merchants live and trade."
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_chapel.Name"
+msgid "Small Church"
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_chapel.Description"
+msgid "A modest parish church where the townsfolk gather for prayer."
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_church.Name"
+msgid "Church"
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_church.Description"
+msgid "A stone church with a resident priest. It comforts the people and strengthens the peace of the town."
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_abbey.Name"
+msgid "Abbey"
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_abbey.Description"
+msgid "A large church served by a community of monks. It serves the whole region as a house of prayer, study and charity."
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_cathedral.Name"
+msgid "Cathedral"
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_cathedral.Description"
+msgid "The seat of a bishop: a great church that draws pilgrims and clerks to the city."
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_huge_cathedral.Name"
+msgid "Great Cathedral"
+msgstr ""
+
+msgctxt "content.buildings.wom_catholic_huge_cathedral.Description"
+msgid "A vast cathedral whose towers can be seen from far away. It shows the wealth and devotion of the realm."
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_small_church.Name"
+msgid "Small Orthodox Church"
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_small_church.Description"
+msgid "A humble parish church of the eastern rite, well built and dear to its people."
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_church.Name"
+msgid "Orthodox Church"
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_church.Description"
+msgid "A stone church with a resident priest, where the people gather for the liturgy."
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_abbey.Name"
+msgid "Orthodox Abbey"
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_abbey.Description"
+msgid "A spacious abbey church, the seat of the eastern faith in these lands and a house of study for its clergy."
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_cathedral.Name"
+msgid "Orthodox Cathedral"
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_cathedral.Description"
+msgid "The seat of a bishop of the eastern church, a great domed temple that draws pilgrims to the city."
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_huge_cathedral.Name"
+msgid "Great Orthodox Cathedral"
+msgstr ""
+
+msgctxt "content.buildings.wom_orthodox_huge_cathedral.Description"
+msgid "The greatest temple of the eastern church in the land, its domes visible from far away."
+msgstr ""
+
+msgctxt "content.buildings.wom_small_masjid.Name"
+msgid "Small Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_small_masjid.Description"
+msgid "A small prayer house serving a single quarter of the town."
+msgstr ""
+
+msgctxt "content.buildings.wom_masjid.Name"
+msgid "Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_masjid.Description"
+msgid "A modest prayer hall at a street corner, where the men of the quarter answer the call to prayer."
+msgstr ""
+
+msgctxt "content.buildings.wom_minareted_masjid.Name"
+msgid "Grand Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_minareted_masjid.Description"
+msgid "A large mosque with a tall minaret whose call to prayer is heard across the town."
+msgstr ""
+
+msgctxt "content.buildings.wom_jama.Name"
+msgid "Great Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_jama.Description"
+msgid "A Friday mosque where the faithful gather for the weekly sermon. It is the spiritual heart of the town."
+msgstr ""
+
+msgctxt "content.buildings.wom_great_jama.Name"
+msgid "Great Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_great_jama.Description"
+msgid "The chief Friday mosque of the realm, large enough for every believer, with a college for scholars attached."
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_small_masjid.Name"
+msgid "Small Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_small_masjid.Description"
+msgid "A small prayer house serving a single quarter of the town."
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_masjid.Name"
+msgid "Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_masjid.Description"
+msgid "A modest prayer hall at a street corner, where the men of the quarter answer the call to prayer."
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_minareted_masjid.Name"
+msgid "Grand Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_minareted_masjid.Description"
+msgid "A large mosque with a tall minaret whose call to prayer is heard across the town."
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_jama.Name"
+msgid "Great Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_jama.Description"
+msgid "A Friday mosque where the faithful gather for the weekly sermon. It is the spiritual heart of the town."
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_great_jama.Name"
+msgid "Great Mosque"
+msgstr ""
+
+msgctxt "content.buildings.wom_shia_great_jama.Description"
+msgid "The chief Friday mosque of the realm, large enough for every believer, with a college for scholars attached."
+msgstr ""
+
+msgctxt "content.buildings.wom_pagan_shrine.Name"
+msgid "Shrine"
+msgstr ""
+
+msgctxt "content.buildings.wom_pagan_shrine.Description"
+msgid "A humble altar of turf and stone where villagers leave tokens and mutter charms to the spirits of field and hearth."
+msgstr ""
+
+msgctxt "content.buildings.wom_pagan_sacred_grove.Name"
+msgid "Sacred Grove"
+msgstr ""
+
+msgctxt "content.buildings.wom_pagan_sacred_grove.Description"
+msgid "An ancient grove given over to the gods. Here the elders hold judgement, give blessings and make sacrifice."
+msgstr ""
+
+msgctxt "content.buildings.wom_fairground_latin.Name"
+msgid "Fairground"
+msgstr ""
+
+msgctxt "content.buildings.wom_fairground_latin.Description"
+msgid "A wide square given over to seasonal fairs, where farmers, pedlars and foreign merchants meet and trade."
+msgstr ""
+
+msgctxt "content.buildings.wom_tourney_fields.Name"
+msgid "Tourney Fields"
+msgstr ""
+
+msgctxt "content.buildings.wom_tourney_fields.Description"
+msgid "An open ground with lists and stands where knights hold tournaments. The crowd loves the spectacle and the crown loves the loyal knights it makes."
+msgstr ""
+
+msgctxt "content.buildings.wom_tavern.Name"
+msgid "Tavern"
+msgstr ""
+
+msgctxt "content.buildings.wom_tavern.Description"
+msgid "A place to drink, gossip and gamble. It lifts the spirits of the town and loosens tongues for those who listen."
+msgstr ""
+
+msgctxt "content.buildings.wom_hippodrome.Name"
+msgid "Hippodrome"
+msgstr ""
+
+msgctxt "content.buildings.wom_hippodrome.Description"
+msgid "A huge stadium for horse and chariot races. When the races are held, the entire city comes out to watch and wager."
+msgstr ""
+
+msgctxt "content.buildings.wom_gathering_ground.Name"
+msgid "Gathering Ground"
+msgstr ""
+
+msgctxt "content.buildings.wom_gathering_ground.Description"
+msgid "An open green where games, festivals and clan councils are held. Such meetings keep a people united."
+msgstr ""
+
+msgctxt "content.buildings.wom_feasting_hall.Name"
+msgid "Feasting Hall"
+msgstr ""
+
+msgctxt "content.buildings.wom_feasting_hall.Description"
+msgid "The lord's great wooden hall, where his retainers are feasted and the old tales recited. Oaths are sworn over the mead here."
+msgstr ""
+
+msgctxt "content.buildings.wom_bazaar.Name"
+msgid "Bazaar"
+msgstr ""
+
+msgctxt "content.buildings.wom_bazaar.Description"
+msgid "A roofed market street where local traders and far-travelled merchants sell their goods."
+msgstr ""
+
+msgctxt "content.buildings.wom_gathering_camp.Name"
+msgid "Gathering Camp"
+msgstr ""
+
+msgctxt "content.buildings.wom_gathering_camp.Description"
+msgid "A seasonal encampment where nomadic clans barter, marry and settle their affairs."
+msgstr ""
+
+msgctxt "content.buildings.wom_public_baths.Name"
+msgid "Public Baths"
+msgstr ""
+
+msgctxt "content.buildings.wom_public_baths.Description"
+msgid "A bathhouse of hot rooms and pools, where townsfolk wash and talk. It keeps the town clean and healthy."
+msgstr ""
+
+msgctxt "content.buildings.wom_aqueduct.Name"
+msgid "Aqueduct"
+msgstr ""
+
+msgctxt "content.buildings.wom_aqueduct.Description"
+msgid "A stone channel that carries fresh water into the town. Clean water keeps the people healthy and the fountains running."
+msgstr ""
+
+msgctxt "content.buildings.wom_great_aqueduct_latin.Name"
+msgid "Great Aqueduct"
+msgstr ""
+
+msgctxt "content.buildings.wom_great_aqueduct_latin.Description"
+msgid "Arcades of stonework channel a river through the walls, so that public basins, bath-houses and fountains never run dry."
+msgstr ""
+
+msgctxt "content.buildings.wom_public_baths_byzantine.Name"
+msgid "Public Baths"
+msgstr ""
+
+msgctxt "content.buildings.wom_public_baths_byzantine.Description"
+msgid "A bathhouse of hot rooms and pools, where townsfolk wash and talk. It keeps the town clean and healthy."
+msgstr ""
+
+msgctxt "content.buildings.wom_aqueduct_byzantine.Name"
+msgid "Aqueduct"
+msgstr ""
+
+msgctxt "content.buildings.wom_aqueduct_byzantine.Description"
+msgid "A stone channel that carries fresh water into the town. Clean water keeps the people healthy and the fountains running."
+msgstr ""
+
+msgctxt "content.buildings.wom_great_aqueduct_byzantine.Name"
+msgid "Great Aqueduct"
+msgstr ""
+
+msgctxt "content.buildings.wom_great_aqueduct_byzantine.Description"
+msgid "Arcades of stonework channel a river through the walls, so that public basins, bath-houses and fountains never run dry."
+msgstr ""
+
+msgctxt "content.buildings.wom_public_baths_muslim.Name"
+msgid "Public Baths"
+msgstr ""
+
+msgctxt "content.buildings.wom_public_baths_muslim.Description"
+msgid "A bathhouse of hot rooms and pools, where townsfolk wash and talk. It keeps the town clean and healthy."
+msgstr ""
+
+msgctxt "content.buildings.wom_bimaristan.Name"
+msgid "Bimaristan"
+msgstr ""
+
+msgctxt "content.buildings.wom_bimaristan.Description"
+msgid "A hospital where physicians treat their patients with herbs, rest and clean beds."
+msgstr ""
+
+msgctxt "content.buildings.wom_public_baths_celtic.Name"
+msgid "Public Baths"
+msgstr ""
+
+msgctxt "content.buildings.wom_public_baths_celtic.Description"
+msgid "A bathhouse of hot rooms and pools, where townsfolk wash and talk. It keeps the town clean and healthy."
+msgstr ""
+
+msgctxt "content.buildings.wom_aqueduct_celtic.Name"
+msgid "Aqueduct"
+msgstr ""
+
+msgctxt "content.buildings.wom_aqueduct_celtic.Description"
+msgid "A stone channel that carries fresh water into the town. Clean water keeps the people healthy and the fountains running."
+msgstr ""
+
+msgctxt "content.buildings.wom_healers_tent.Name"
+msgid "Healer's Tent"
+msgstr ""
+
+msgctxt "content.buildings.wom_healers_tent.Description"
+msgid "A tent hung with drying herbs and stocked with splints and salves, where the clan's healers mend its wounded."
+msgstr ""
+
+msgctxt "content.buildings.wom_healing_camp.Name"
+msgid "Healing Camp"
+msgstr ""
+
+msgctxt "content.buildings.wom_healing_camp.Description"
+msgid "A quiet camp by fresh springs where skilled bonesetters and nurses let the sick rest, eat and regain their strength."
+msgstr ""
+
+msgctxt "content.buildings.wom_library.Name"
+msgid "Library"
+msgstr ""
+
+msgctxt "content.buildings.wom_library.Description"
+msgid "A modest room of books and scrolls where clerks learn reading and writing."
+msgstr ""
+
+msgctxt "content.buildings.wom_university.Name"
+msgid "University"
+msgstr ""
+
+msgctxt "content.buildings.wom_university.Description"
+msgid "A community of masters and students with the right to teach. Its scholars serve the crown as lawyers, doctors and clerks."
+msgstr ""
+
+msgctxt "content.buildings.wom_academy.Name"
+msgid "Academy"
+msgstr ""
+
+msgctxt "content.buildings.wom_academy.Description"
+msgid "A school for advanced study, where clerks, engineers and officers are trained for the service of the realm."
+msgstr ""
+
+msgctxt "content.buildings.wom_madrasa.Name"
+msgid "Madrasa"
+msgstr ""
+
+msgctxt "content.buildings.wom_madrasa.Description"
+msgid "A school beside the mosque where boys are taught writing, reading and arithmetic, and the ablest pass on to law and medicine."
+msgstr ""
+
+msgctxt "content.buildings.wom_higher_madrasa.Name"
+msgid "Great Madrasa"
+msgstr ""
+
+msgctxt "content.buildings.wom_higher_madrasa.Description"
+msgid "A college of higher learning where the best scholars teach law, medicine and arithmetic."
+msgstr ""
+
+msgctxt "content.buildings.wom_shrine_school.Name"
+msgid "Shrine School"
+msgstr ""
+
+msgctxt "content.buildings.wom_shrine_school.Description"
+msgid "The old pass on to the young what they know of gods and spirits, the legends of their tribe and how the year is counted."
+msgstr ""
+
+msgctxt "content.buildings.wom_house_of_learning.Name"
+msgid "House of Learning"
+msgstr ""
+
+msgctxt "content.buildings.wom_house_of_learning.Description"
+msgid "A great library and college where learned men study the stars, the healing arts and the law. Princes call its graduates to their councils."
+msgstr ""
+
+msgctxt "content.buildings.wom_armourer.Name"
+msgid "Armourer"
+msgstr ""
+
+msgctxt "content.buildings.wom_armourer.Description"
+msgid "A master smith who makes mail, helmets and plate. Better armour for the lord's soldiers begins in his workshop."
+msgstr ""

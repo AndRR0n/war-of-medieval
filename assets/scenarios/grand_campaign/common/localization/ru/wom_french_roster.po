@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "content.units.wom_french_roster_peasants.Name"
+msgid "Peasants"
+msgstr "Крестьяне"
+
+msgctxt "content.units.wom_french_roster_peasants.Description"
+msgid "A large and cheap levy armed with whatever tools and weapons they could find, but with no shields or armour. Better at holding ground for a short while than at winning a drawn-out melee."
+msgstr "Многочисленное и дешёвое ополчение с чем попало — вилами и перекованным инструментом, но без щитов и доспехов. Способно ненадолго сдержать врага, но не выдерживает долгого рукопашного боя."
+
+msgctxt "content.units.wom_french_roster_peasant_crossbowmen.Name"
+msgid "Peasant Crossbowmen"
+msgstr "Крестьяне-арбалетчики"
+
+msgctxt "content.units.wom_french_roster_peasant_crossbowmen.Description"
+msgid "Cheap crossbowmen whose armour-piercing bolts can hurt armoured troops. Slow to reload and poor in melee."
+msgstr "Дешёвые арбалетчики, чьи бронебойные болты опасны даже для бронированных войск. Медленно перезаряжаются и слабы в ближнем бою."
+
+msgctxt "content.units.wom_french_roster_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr "Конные сержанты"
+
+msgctxt "content.units.wom_french_roster_mounted_sergeants.Description"
+msgid "Light cavalry with spears and swords. Useful for pursuit and flank attacks, but not for breaking steady heavy infantry."
+msgstr "Лёгкая кавалерия с копьями и мечами. Хороша для преследования и фланговых атак, но не для прорыва устойчивой тяжёлой пехоты."
+
+msgctxt "content.units.wom_french_roster_sergeant_spearmen.Name"
+msgid "Sergeant Spearmen"
+msgstr "Копейщики-сержанты"
+
+msgctxt "content.units.wom_french_roster_sergeant_spearmen.Description"
+msgid "Professional spearmen with shields. They are stronger and more reliable than militia, and can anchor a battle line."
+msgstr "Профессиональные копейщики со щитами. Сильнее и надёжнее ополчения и способны держать основу боевой линии."
+
+msgctxt "content.units.wom_french_roster_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr "Феодальные рыцари"
+
+msgctxt "content.units.wom_french_roster_feudal_knights.Description"
+msgid "The armoured core of a feudal army. Their charge is powerful, and their swords keep them useful after the first impact."
+msgstr "Бронированное ядро феодальной армии. Их удар сокрушителен, а мечи сохраняют боевую ценность после первой сшибки."
+
+msgctxt "content.units.wom_french_roster_chivalric_knights.Name"
+msgid "Chivalric Knights"
+msgstr "Доблестные рыцари"
+
+msgctxt "content.units.wom_french_roster_chivalric_knights.Description"
+msgid "Elite noble cavalry in heavy armour, with a powerful lance charge and maces. They combine the best protection with high morale, but are expensive."
+msgstr "Элитная тяжёлая конница в броне: мощный таранный удар копьями и булавы. Лучшая защита и высокая мораль, но дорогое содержание."
+
+msgctxt "content.units.wom_french_roster_aventurier.Name"
+msgid "Aventurier"
+msgstr "Авантюристы"
+
+msgctxt "content.units.wom_french_roster_aventurier.Description"
+msgid "Elite professional crossbowmen with steel bows. Their heavy bolts and swords make them deadly at any range."
+msgstr "Элитные профессиональные арбалетчики со стальными луками. Тяжёлые болты и мечи делают их смертоносными на любой дистанции."
+
+msgctxt "content.units.wom_french_roster_scots_guard.Name"
+msgid "Scots Guard"
+msgstr "Шотландская гвардия"
+
+msgctxt "content.units.wom_french_roster_scots_guard.Description"
+msgid "Veteran royal archers with heavy bows and plenty of combat experience. They shoot hard and can defend themselves in melee."
+msgstr "Ветераны-лучники королевской гвардии с тяжёлыми луками и большим боевым опытом. Сильно стреляют и способны постоять за себя в ближнем бою."
+
+msgctxt "content.units.wom_french_roster_french_mounted_archers.Name"
+msgid "French Mounted Archers"
+msgstr "Французские конные лучники"
+
+msgctxt "content.units.wom_french_roster_french_mounted_archers.Description"
+msgid "Mounted bowmen who harass slow formations and pursue fleeing troops. They rely on mobility rather than a charge."
+msgstr "Конные лучники, изматывающие медленные построения и преследующие бегущих. Полагаются на подвижность, а не на таранный удар."
+
+msgctxt "content.units.wom_french_roster_pikemen.Name"
+msgid "Pikemen"
+msgstr "Пикинёры"
+
+msgctxt "content.units.wom_french_roster_pikemen.Description"
+msgid "Trained long-pike infantry with enough discipline to stop cavalry and absorb a charge."
+msgstr "Обученная пехота с длинными пиками, способная остановить кавалерию и выдержать удар."
+
+msgctxt "content.units.wom_french_roster_peasant_archers.Name"
+msgid "Peasant Archers"
+msgstr "Крестьяне-лучники"
+
+msgctxt "content.units.wom_french_roster_peasant_archers.Description"
+msgid "Inexpensive bowmen with little protection and weak melee weapons. Their arrows are effective against lightly armoured targets."
+msgstr "Недорогие лучники со слабой защитой и оружием ближнего боя. Их стрелы наиболее эффективны против легкобронированных целей."
+
+msgctxt "content.units.wom_french_roster_voulgier.Name"
+msgid "Voulgier"
+msgstr "Вульжники"
+
+msgctxt "content.units.wom_french_roster_voulgier.Description"
+msgid "Armoured infantry with heavy armour-piercing axes. They can break armoured formations, but have no shields against missiles."
+msgstr "Бронированная пехота с тяжёлыми бронебойными топорами. Способна проламывать тяжёлый строй, но не имеет щитов против обстрела."
+
+msgctxt "content.units.wom_french_roster_knights_on_foot.Name"
+msgid "Knights on Foot"
+msgstr "Рыцари-пехотинцы"
+
+msgctxt "content.units.wom_french_roster_knights_on_foot.Description"
+msgid "Dismounted noble knights fighting on foot with poleaxes. In heavy armour and with high morale they are among the best infantry in the game, but they are expensive and carry no shields."
+msgstr "Спешенные знатные рыцари, сражающиеся в пешем строю с полэксами. Тяжёлая броня и высокая мораль делают их одной из лучших пехот в игре, но они дороги и не имеют щитов."

@@ -1,0 +1,10 @@
+-- Combined War of Medieval roster: stock updates, combined overrides, then gates.
+require("english_updates")
+require("scottish_updates")
+require("french_updates")
+require("irish_updates")
+require("majors_updates")
+require("minors_updates")
+require("gates")
+require("wom_visuals_updates")
+require("wom_bodyguards_updates")

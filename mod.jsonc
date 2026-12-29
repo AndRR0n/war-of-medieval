@@ -1,0 +1,9 @@
+{
+    "id": "wom_rosters",
+    "name": "War of Medieval",
+    "version": "0.1.5",
+    "game_version": "1.0",
+    "dependencies": [
+        "base >= 1.0.0"
+    ]
+}

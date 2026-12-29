@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: War of Medieval French Roster 0.1.5\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.units.wom_french_roster_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_peasants.Description"
+msgid "A large and cheap levy armed with whatever tools and weapons they could find, but with no shields or armour. Better at holding ground for a short while than at winning a drawn-out melee."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_peasant_crossbowmen.Name"
+msgid "Peasant Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_peasant_crossbowmen.Description"
+msgid "Cheap crossbowmen whose armour-piercing bolts can hurt armoured troops. Slow to reload and poor in melee."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_mounted_sergeants.Description"
+msgid "Light cavalry with spears and swords. Useful for pursuit and flank attacks, but not for breaking steady heavy infantry."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_sergeant_spearmen.Name"
+msgid "Sergeant Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_sergeant_spearmen.Description"
+msgid "Professional spearmen with shields. They are stronger and more reliable than militia, and can anchor a battle line."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_feudal_knights.Description"
+msgid "The armoured core of a feudal army. Their charge is powerful, and their swords keep them useful after the first impact."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_chivalric_knights.Name"
+msgid "Chivalric Knights"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_chivalric_knights.Description"
+msgid "Elite noble cavalry in heavy armour, with a powerful lance charge and maces. They combine the best protection with high morale, but are expensive."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_aventurier.Name"
+msgid "Aventurier"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_aventurier.Description"
+msgid "Elite professional crossbowmen with steel bows. Their heavy bolts and swords make them deadly at any range."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_scots_guard.Name"
+msgid "Scots Guard"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_scots_guard.Description"
+msgid "Veteran royal archers with heavy bows and plenty of combat experience. They shoot hard and can defend themselves in melee."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_french_mounted_archers.Name"
+msgid "French Mounted Archers"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_french_mounted_archers.Description"
+msgid "Mounted bowmen who harass slow formations and pursue fleeing troops. They rely on mobility rather than a charge."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_pikemen.Name"
+msgid "Pikemen"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_pikemen.Description"
+msgid "Trained long-pike infantry with enough discipline to stop cavalry and absorb a charge."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_peasant_archers.Name"
+msgid "Peasant Archers"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_peasant_archers.Description"
+msgid "Inexpensive bowmen with little protection and weak melee weapons. Their arrows are effective against lightly armoured targets."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_voulgier.Name"
+msgid "Voulgier"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_voulgier.Description"
+msgid "Armoured infantry with heavy armour-piercing axes. They can break armoured formations, but have no shields against missiles."
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_knights_on_foot.Name"
+msgid "Knights on Foot"
+msgstr ""
+
+msgctxt "content.units.wom_french_roster_knights_on_foot.Description"
+msgid "Dismounted noble knights fighting on foot with poleaxes. In heavy armour and with high morale they are among the best infantry in the game, but they are expensive and carry no shields."
+msgstr ""

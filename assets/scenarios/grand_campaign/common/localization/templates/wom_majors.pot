@@ -1,0 +1,1822 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: War of Medieval Majors Roster 0.1.5\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.units.wom_hre_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_hre_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_hre_town_militia.Name"
+msgid "Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_hre_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_hre_spear_militia.Name"
+msgid "Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_hre_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_hre_sergeant_spearmen.Name"
+msgid "Sergeant Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_hre_sergeant_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_hre_halberd_militia.Name"
+msgid "Halberd Militia"
+msgstr ""
+
+msgctxt "content.units.wom_hre_halberd_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_hre_zweihander.Name"
+msgid "Two-handed Swordsmen"
+msgstr ""
+
+msgctxt "content.units.wom_hre_zweihander.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_hre_landschneckt_pikemen.Name"
+msgid "Landsknecht Pikemen"
+msgstr ""
+
+msgctxt "content.units.wom_hre_landschneckt_pikemen.Description"
+msgid "Very long spears carried in close ranks. While the formation keeps its order no horse will charge home; once it breaks, the pikes are useless."
+msgstr ""
+
+msgctxt "content.units.wom_hre_peasant_archers.Name"
+msgid "Peasant Archers"
+msgstr ""
+
+msgctxt "content.units.wom_hre_peasant_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_hre_peasant_crossbowmen.Name"
+msgid "Peasant Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_hre_peasant_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_hre_pavise_crossbowmen.Name"
+msgid "Pavise Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_hre_pavise_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_hre_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_hre_mounted_sergeants.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_hre_imperial_knights.Name"
+msgid "Imperial Knights"
+msgstr ""
+
+msgctxt "content.units.wom_hre_imperial_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_hre_gothic_knights.Name"
+msgid "Plate Knights"
+msgstr ""
+
+msgctxt "content.units.wom_hre_gothic_knights.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_hre_dismounted_imperial_knights.Name"
+msgid "Dismounted Imperial Knights"
+msgstr ""
+
+msgctxt "content.units.wom_hre_dismounted_imperial_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_hre_dismounted_gothic_knights.Name"
+msgid "Dismounted Plate Knights"
+msgstr ""
+
+msgctxt "content.units.wom_hre_dismounted_gothic_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_lca_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_lca_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_lca_town_militia.Name"
+msgid "Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_lca_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_lca_spear_militia.Name"
+msgid "Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_lca_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_lca_swordsmen_militia.Name"
+msgid "Swordsmen Militia"
+msgstr ""
+
+msgctxt "content.units.wom_lca_swordsmen_militia.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr ""
+
+msgctxt "content.units.wom_lca_javelinmen.Name"
+msgid "Javelinmen"
+msgstr ""
+
+msgctxt "content.units.wom_lca_javelinmen.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_lca_almughavars.Name"
+msgid "Almogavars"
+msgstr ""
+
+msgctxt "content.units.wom_lca_almughavars.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_lca_crossbow_militia.Name"
+msgid "Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_lca_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_lca_pavise_crossbowmen.Name"
+msgid "Pavise Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_lca_pavise_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_lca_jinetes.Name"
+msgid "Javelin Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_lca_jinetes.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_lca_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_lca_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_lca_knights_of_santiago.Name"
+msgid "Knights of Santiago"
+msgstr ""
+
+msgctxt "content.units.wom_lca_knights_of_santiago.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_lca_dismounted_feudal_knights.Name"
+msgid "Dismounted Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_lca_dismounted_feudal_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_lca_chivalric_knights.Name"
+msgid "Cid's Mesnada"
+msgstr ""
+
+msgctxt "content.units.wom_lca_chivalric_knights.Description"
+msgid "The mesnada of Rodrigo Diaz, the Cid: mailed riders who have fought for Christian and Moor alike. Veterans of many border campaigns, they charge without hesitation."
+msgstr ""
+
+msgctxt "content.units.wom_lca_caballeros_villanos.Name"
+msgid "Caballeros Villanos"
+msgstr ""
+
+msgctxt "content.units.wom_lca_caballeros_villanos.Description"
+msgid "Free townsmen who serve the king as horsemen in return for their privileges: a good horse, spear and shield, and the right to call themselves knights. Lightly armoured but useful."
+msgstr ""
+
+msgctxt "content.units.wom_lca_mozarabs.Name"
+msgid "Mozarabs"
+msgstr ""
+
+msgctxt "content.units.wom_lca_mozarabs.Description"
+msgid "Christians of the old Visigothic rite who kept their faith under Muslim rule. They throw the javelin with the ease of long practice and know the country better than any newcomer."
+msgstr ""
+
+msgctxt "content.units.wom_por_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_por_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_por_town_militia.Name"
+msgid "Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_por_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_por_spear_militia.Name"
+msgid "Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_por_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_por_swordsmen_militia.Name"
+msgid "Swordsmen Militia"
+msgstr ""
+
+msgctxt "content.units.wom_por_swordsmen_militia.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr ""
+
+msgctxt "content.units.wom_por_lusitanian_javelinmen.Name"
+msgid "Lusitanian Javelinmen"
+msgstr ""
+
+msgctxt "content.units.wom_por_lusitanian_javelinmen.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_por_almughavars.Name"
+msgid "Almogavars"
+msgstr ""
+
+msgctxt "content.units.wom_por_almughavars.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_por_crossbow_militia.Name"
+msgid "Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_por_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_por_pavise_crossbowmen.Name"
+msgid "Pavise Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_por_pavise_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_por_jinetes.Name"
+msgid "Javelin Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_por_jinetes.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_por_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_por_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_por_portuguese_knights.Name"
+msgid "Portuguese Knights"
+msgstr ""
+
+msgctxt "content.units.wom_por_portuguese_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_por_knights_of_santiago.Name"
+msgid "Knights of Santiago"
+msgstr ""
+
+msgctxt "content.units.wom_por_knights_of_santiago.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_por_dismounted_portuguese_knights.Name"
+msgid "Dismounted Portuguese Knights"
+msgstr ""
+
+msgctxt "content.units.wom_por_dismounted_portuguese_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_por_grey_border_knights.Name"
+msgid "Grey Border Knights"
+msgstr ""
+
+msgctxt "content.units.wom_por_grey_border_knights.Description"
+msgid "Frontier knights of the Portuguese march, hardened by years of raiding across the border. Mail, spear and shield, and a horse that knows the hills as well as they do."
+msgstr ""
+
+msgctxt "content.units.wom_por_mountain_spearmen.Name"
+msgid "Mountain Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_por_mountain_spearmen.Description"
+msgid "Spearmen of the northern mountains, raised by their lords to hold the passes. They carry a good shield and a measure of armour, and fight well on broken ground."
+msgstr ""
+
+msgctxt "content.units.wom_mil_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_mil_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_mil_italian_militia.Name"
+msgid "Commune Militia"
+msgstr ""
+
+msgctxt "content.units.wom_mil_italian_militia.Description"
+msgid "Citizens of the commune called out with spear and shield: better paid and better led than peasant levies, and proud of their city."
+msgstr ""
+
+msgctxt "content.units.wom_mil_italian_spear_militia.Name"
+msgid "Italian Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_mil_italian_spear_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_mil_armored_sergeants.Name"
+msgid "Armoured Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_mil_armored_sergeants.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_mil_italian_maa.Name"
+msgid "Italian Men-at-Arms"
+msgstr ""
+
+msgctxt "content.units.wom_mil_italian_maa.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_mil_pike_militia.Name"
+msgid "Pike Militia"
+msgstr ""
+
+msgctxt "content.units.wom_mil_pike_militia.Description"
+msgid "Very long spears carried in close ranks. While the formation keeps its order no horse will charge home; once it breaks, the pikes are useless."
+msgstr ""
+
+msgctxt "content.units.wom_mil_genoese_crossbow_militia.Name"
+msgid "Genoese Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_mil_genoese_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_mil_genoese_crossbowmen.Name"
+msgid "Genoese Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_mil_genoese_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_mil_pavise_crossbowmen.Name"
+msgid "Pavise Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_mil_pavise_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_mil_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_mil_mounted_sergeants.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_mil_italian_cavalry_militia.Name"
+msgid "Italian Cavalry Militia"
+msgstr ""
+
+msgctxt "content.units.wom_mil_italian_cavalry_militia.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_mil_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_mil_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_mil_broken_lances.Name"
+msgid "Mounted Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_mil_broken_lances.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_mil_dismounted_italian_maa.Name"
+msgid "Dismounted Italian Men-at-Arms"
+msgstr ""
+
+msgctxt "content.units.wom_mil_dismounted_italian_maa.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_mil_carroccio_guard.Name"
+msgid "Carroccio Guard"
+msgstr ""
+
+msgctxt "content.units.wom_mil_carroccio_guard.Description"
+msgid "Picked swordsmen of the commune who guard the carroccio and its great bell in battle. Armoured in mail with sword and shield, they are the steady heart of the Milanese line."
+msgstr ""
+
+msgctxt "content.units.wom_ven_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_ven_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_ven_italian_militia.Name"
+msgid "Italian Militia"
+msgstr ""
+
+msgctxt "content.units.wom_ven_italian_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_ven_italian_spear_militia.Name"
+msgid "Italian Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_ven_italian_spear_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_ven_armored_sergeants.Name"
+msgid "Armoured Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_ven_armored_sergeants.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_ven_venetian_heavy_infantry.Name"
+msgid "Venetian Heavy Infantry"
+msgstr ""
+
+msgctxt "content.units.wom_ven_venetian_heavy_infantry.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_ven_pike_militia.Name"
+msgid "Pike Militia"
+msgstr ""
+
+msgctxt "content.units.wom_ven_pike_militia.Description"
+msgid "Very long spears carried in close ranks. While the formation keeps its order no horse will charge home; once it breaks, the pikes are useless."
+msgstr ""
+
+msgctxt "content.units.wom_ven_venetian_archers.Name"
+msgid "Venetian Archers"
+msgstr ""
+
+msgctxt "content.units.wom_ven_venetian_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_ven_pavise_crossbow_militia.Name"
+msgid "Venetian Heavy Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_ven_pavise_crossbow_militia.Description"
+msgid "Crossbowmen of the Venetian militia in mail and behind pavises: well protected and steady, though their shooting is slower than that of the best marksmen."
+msgstr ""
+
+msgctxt "content.units.wom_ven_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_ven_mounted_sergeants.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_ven_stradiots.Name"
+msgid "Stradiots"
+msgstr ""
+
+msgctxt "content.units.wom_ven_stradiots.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_ven_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_ven_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_ven_broken_lances.Name"
+msgid "Mounted Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_ven_broken_lances.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_ven_dismounted_italian_maa.Name"
+msgid "Dismounted Italian Men-at-Arms"
+msgstr ""
+
+msgctxt "content.units.wom_ven_dismounted_italian_maa.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_ven_dismounted_broken_lances.Name"
+msgid "Dismounted Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_ven_dismounted_broken_lances.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_ven_arsenalotti.Name"
+msgid "Arsenalotti"
+msgstr ""
+
+msgctxt "content.units.wom_ven_arsenalotti.Description"
+msgid "Shipyard hands and marines of the Venetian Arsenal: tough working men with hand axe and shield, used to boarding actions and street fighting. Brave in a rush, but light troops."
+msgstr ""
+
+msgctxt "content.units.wom_apu_southern_peasants.Name"
+msgid "Southern Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_apu_southern_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_apu_italian_militia.Name"
+msgid "Italian Militia"
+msgstr ""
+
+msgctxt "content.units.wom_apu_italian_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_apu_italian_spear_militia.Name"
+msgid "Italian Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_apu_italian_spear_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_apu_sergeant_spearmen.Name"
+msgid "Sergeant Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_apu_sergeant_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_apu_armored_sergeants.Name"
+msgid "Armoured Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_apu_armored_sergeants.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_apu_sword_and_buckler_men.Name"
+msgid "Sword and Buckler Men"
+msgstr ""
+
+msgctxt "content.units.wom_apu_sword_and_buckler_men.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr ""
+
+msgctxt "content.units.wom_apu_halberd_militia.Name"
+msgid "Halberd Militia"
+msgstr ""
+
+msgctxt "content.units.wom_apu_halberd_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_apu_sicilian_muslim_archers.Name"
+msgid "Sicilian Muslim Archers"
+msgstr ""
+
+msgctxt "content.units.wom_apu_sicilian_muslim_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_apu_pavise_crossbow_militia.Name"
+msgid "Pavise Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_apu_pavise_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_apu_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_apu_mounted_sergeants.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_apu_italian_cavalry_militia.Name"
+msgid "Italian Cavalry Militia"
+msgstr ""
+
+msgctxt "content.units.wom_apu_italian_cavalry_militia.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_apu_norman_knights.Name"
+msgid "Norman Knights"
+msgstr ""
+
+msgctxt "content.units.wom_apu_norman_knights.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_apu_chivalric_knights.Name"
+msgid "Noble Knights"
+msgstr ""
+
+msgctxt "content.units.wom_apu_chivalric_knights.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_apu_condottieri.Name"
+msgid "Condottieri"
+msgstr ""
+
+msgctxt "content.units.wom_apu_condottieri.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_apu_dismounted_norman_knights.Name"
+msgid "Dismounted Norman Knights"
+msgstr ""
+
+msgctxt "content.units.wom_apu_dismounted_norman_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_pap_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_pap_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_pap_italian_militia.Name"
+msgid "Italian Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pap_italian_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_pap_italian_spear_militia.Name"
+msgid "Italian Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pap_italian_spear_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_pap_armored_sergeants.Name"
+msgid "Armoured Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_pap_armored_sergeants.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_pap_papal_guard.Name"
+msgid "Papal Guard"
+msgstr ""
+
+msgctxt "content.units.wom_pap_papal_guard.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_pap_halberd_militia.Name"
+msgid "Halberd Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pap_halberd_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_pap_pavise_crossbow_militia.Name"
+msgid "Pavise Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pap_pavise_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_pap_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr ""
+
+msgctxt "content.units.wom_pap_mounted_sergeants.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_pap_italian_cavalry_militia.Name"
+msgid "Italian Cavalry Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pap_italian_cavalry_militia.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_pap_broken_lances.Name"
+msgid "Mounted Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_pap_broken_lances.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_pap_dismounted_italian_maa.Name"
+msgid "Dismounted Italian Men-at-Arms"
+msgstr ""
+
+msgctxt "content.units.wom_pap_dismounted_italian_maa.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_pap_dismounted_broken_lances.Name"
+msgid "Dismounted Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_pap_dismounted_broken_lances.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_pap_norman_vassal_knights.Name"
+msgid "Norman Vassal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_pap_norman_vassal_knights.Description"
+msgid "Norman knights who hold their lands of the Church and ride at the pope's call. Mailed riders with lance and shield, as dangerous in a charge as any in Italy."
+msgstr ""
+
+msgctxt "content.units.wom_pap_dismounted_norman_vassals.Name"
+msgid "Dismounted Norman Vassals"
+msgstr ""
+
+msgctxt "content.units.wom_pap_dismounted_norman_vassals.Description"
+msgid "Norman vassals who have left their horses behind to fight on foot: mail, sword and shield, and the same stubbornness that carries their charge."
+msgstr ""
+
+msgctxt "content.units.wom_den_peasants.Name"
+msgid "Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_den_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_den_town_militia.Name"
+msgid "Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_den_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_den_spear_militia.Name"
+msgid "Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_den_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_den_viking_raiders.Name"
+msgid "Viking Raiders"
+msgstr ""
+
+msgctxt "content.units.wom_den_viking_raiders.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_den_norse_axemen.Name"
+msgid "Danish Axemen"
+msgstr ""
+
+msgctxt "content.units.wom_den_norse_axemen.Description"
+msgid "Household axemen of the Danish kings: a long-bearded axe in one hand and a good shield in the other, mail on their backs and the memory of the old warbands in their blood."
+msgstr ""
+
+msgctxt "content.units.wom_den_norse_archers.Name"
+msgid "Norse Archers"
+msgstr ""
+
+msgctxt "content.units.wom_den_norse_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_den_crossbow_militia.Name"
+msgid "Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_den_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_den_scouts.Name"
+msgid "Scouts"
+msgstr ""
+
+msgctxt "content.units.wom_den_scouts.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_den_huscarls.Name"
+msgid "Huscarls"
+msgstr ""
+
+msgctxt "content.units.wom_den_huscarls.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_den_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_den_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_den_chivalric_knights.Name"
+msgid "Noble Knights"
+msgstr ""
+
+msgctxt "content.units.wom_den_chivalric_knights.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_den_dismounted_huscarls.Name"
+msgid "Dismounted Huscarls"
+msgstr ""
+
+msgctxt "content.units.wom_den_dismounted_huscarls.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_den_jomsvikings.Name"
+msgid "Jomsvikings"
+msgstr ""
+
+msgctxt "content.units.wom_den_jomsvikings.Description"
+msgid "Brothers of the Jomsborg warband, sworn to live and die together. Mail, sword and shield, and a discipline that marks them out from the ordinary raiders of the Baltic."
+msgstr ""
+
+msgctxt "content.units.wom_den_wendish_raiders.Name"
+msgid "Wendish Raiders"
+msgstr ""
+
+msgctxt "content.units.wom_den_wendish_raiders.Description"
+msgid "Pagan Slavs of the southern Baltic shore, armed with hand axe and shield. Cheap, hardy and quick to the plunder, they are light troops and should not be asked to hold against knights."
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_peasants.Name"
+msgid "Eastern Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_town_militia.Name"
+msgid "Eastern Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_spear_militia.Name"
+msgid "Eastern Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_spear_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_spearmen.Name"
+msgid "Eastern Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_pol_woodsmen.Name"
+msgid "Woodsmen"
+msgstr ""
+
+msgctxt "content.units.wom_pol_woodsmen.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_pol_halberd_militia.Name"
+msgid "Halberd Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pol_halberd_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_pol_lithuanian_archers.Name"
+msgid "Lithuanian Archers"
+msgstr ""
+
+msgctxt "content.units.wom_pol_lithuanian_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_crossbow_militia.Name"
+msgid "Eastern Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_pol_ee_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_shooters.Name"
+msgid "Polish Shooters"
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_shooters.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_retainers.Name"
+msgid "Polish Retainers"
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_retainers.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_nobles.Name"
+msgid "Polish Nobles"
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_nobles.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_knights.Name"
+msgid "Polish Knights"
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_knights.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_pol_hussars.Name"
+msgid "Hussars"
+msgstr ""
+
+msgctxt "content.units.wom_pol_hussars.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_pol_dismounted_polish_knights.Name"
+msgid "Dismounted Polish Knights"
+msgstr ""
+
+msgctxt "content.units.wom_pol_dismounted_polish_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_druzhina.Name"
+msgid "Polish Druzhina"
+msgstr ""
+
+msgctxt "content.units.wom_pol_polish_druzhina.Description"
+msgid "The prince's household retinue of Poland: mailed foot with sword and shield, the core of a Polish host when the knights dismount."
+msgstr ""
+
+msgctxt "content.units.wom_hun_ee_peasants.Name"
+msgid "Eastern Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_hun_ee_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_hun_ee_town_militia.Name"
+msgid "Eastern Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_hun_ee_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_hun_ee_spear_militia.Name"
+msgid "Eastern Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_hun_ee_spear_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_hun_croat_axemen.Name"
+msgid "Croat Axemen"
+msgstr ""
+
+msgctxt "content.units.wom_hun_croat_axemen.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_hun_pavise_spearmen.Name"
+msgid "Pavise Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_hun_pavise_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_hun_bosnian_archers.Name"
+msgid "Bosnian Archers"
+msgstr ""
+
+msgctxt "content.units.wom_hun_bosnian_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_hun_crossbowmen.Name"
+msgid "Crossbowmen"
+msgstr ""
+
+msgctxt "content.units.wom_hun_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_hun_magyar_cavalry.Name"
+msgid "Magyar Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_hun_magyar_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_hun_hungarian_nobles.Name"
+msgid "Hungarian Nobles"
+msgstr ""
+
+msgctxt "content.units.wom_hun_hungarian_nobles.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_hun_hussars.Name"
+msgid "Hussars"
+msgstr ""
+
+msgctxt "content.units.wom_hun_hussars.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_hun_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_hun_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_hun_e_chivalric_knights.Name"
+msgid "Eastern Noble Knights"
+msgstr ""
+
+msgctxt "content.units.wom_hun_e_chivalric_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_hun_royal_banderium.Name"
+msgid "Royal Banderium"
+msgstr ""
+
+msgctxt "content.units.wom_hun_royal_banderium.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_hun_szekelys.Name"
+msgid "Szekelys"
+msgstr ""
+
+msgctxt "content.units.wom_hun_szekelys.Description"
+msgid "Frontier guards of the eastern marches, the Szekelys live by the sword and the axe. Light, quick, at home on foot among mountain tracks, with a small shield for protection."
+msgstr ""
+
+msgctxt "content.units.wom_hun_pechenegs.Name"
+msgid "Pechenegs"
+msgstr ""
+
+msgctxt "content.units.wom_hun_pechenegs.Description"
+msgid "The broken people of the steppe, driven west of the Dniester: light horsemen with short bows who shoot from the saddle and flee before a charge."
+msgstr ""
+
+msgctxt "content.units.wom_byz_southern_peasants.Name"
+msgid "Southern Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_byz_southern_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_byz_se_town_militia.Name"
+msgid "Southern Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_byz_se_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_byz_se_spear_militia.Name"
+msgid "Southern Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_byz_se_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_byz_byzantine_infantry.Name"
+msgid "Byzantine Infantry"
+msgstr ""
+
+msgctxt "content.units.wom_byz_byzantine_infantry.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr ""
+
+msgctxt "content.units.wom_byz_varangian_guard.Name"
+msgid "Varangian Guard"
+msgstr ""
+
+msgctxt "content.units.wom_byz_varangian_guard.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr ""
+
+msgctxt "content.units.wom_byz_s_archer_militia.Name"
+msgid "Southern Archer Militia"
+msgstr ""
+
+msgctxt "content.units.wom_byz_s_archer_militia.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_byz_trebizond_archers.Name"
+msgid "Trebizond Archers"
+msgstr ""
+
+msgctxt "content.units.wom_byz_trebizond_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_byz_byzantine_guard_archers.Name"
+msgid "Byzantine Guard Archers"
+msgstr ""
+
+msgctxt "content.units.wom_byz_byzantine_guard_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_byz_byzantine_cavalry.Name"
+msgid "Byzantine Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_byz_byzantine_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_byz_skythikon.Name"
+msgid "Steppe Horse Archers"
+msgstr ""
+
+msgctxt "content.units.wom_byz_skythikon.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_byz_vardariotai.Name"
+msgid "Vardar Guards"
+msgstr ""
+
+msgctxt "content.units.wom_byz_vardariotai.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_byz_byzantine_lancers.Name"
+msgid "Byzantine Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_byz_byzantine_lancers.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_byz_kataphractoi.Name"
+msgid "Cataphracts"
+msgstr ""
+
+msgctxt "content.units.wom_byz_kataphractoi.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_byz_latinkon.Name"
+msgid "Latin Knights"
+msgstr ""
+
+msgctxt "content.units.wom_byz_latinkon.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_peasants.Name"
+msgid "Eastern Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_town_militia.Name"
+msgid "Eastern Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_spear_militia.Name"
+msgid "Eastern Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_spear_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_spearmen.Name"
+msgid "Eastern Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_rus_woodsmen.Name"
+msgid "Woodsmen"
+msgstr ""
+
+msgctxt "content.units.wom_rus_woodsmen.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_rus_berdiche_axemen.Name"
+msgid "Berdysh Axemen"
+msgstr ""
+
+msgctxt "content.units.wom_rus_berdiche_axemen.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_archer_militia.Name"
+msgid "Eastern Archer Militia"
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_archer_militia.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_crossbow_militia.Name"
+msgid "Eastern Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_cavalry_militia.Name"
+msgid "Eastern Cavalry Militia"
+msgstr ""
+
+msgctxt "content.units.wom_rus_ee_cavalry_militia.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_rus_kazaks.Name"
+msgid "Black Klobuks"
+msgstr ""
+
+msgctxt "content.units.wom_rus_kazaks.Description"
+msgid "Turkic horsemen of the Ros frontier - Berendei, Torks and Pechenegs - who serve the Rus princes as scouts and raiders. Light ponies, short bows and no armour: they harass, they do not charge home."
+msgstr ""
+
+msgctxt "content.units.wom_rus_boyar_sons.Name"
+msgid "Boyar Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_rus_boyar_sons.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_rus_druzhina.Name"
+msgid "Druzhina"
+msgstr ""
+
+msgctxt "content.units.wom_rus_druzhina.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_rus_tsars_guard.Name"
+msgid "Tsar's Guard"
+msgstr ""
+
+msgctxt "content.units.wom_rus_tsars_guard.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_rus_dismounted_druchima.Name"
+msgid "Dismounted Retainers"
+msgstr ""
+
+msgctxt "content.units.wom_rus_dismounted_druchima.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr ""
+
+msgctxt "content.units.wom_rus_varangian_guard.Name"
+msgid "Varangian Guard"
+msgstr ""
+
+msgctxt "content.units.wom_rus_varangian_guard.Description"
+msgid "Northmen who have taken service with the Rus princes: axe, mail and a round shield, and a name for standing in the hardest of the fighting."
+msgstr ""
+
+msgctxt "content.units.wom_rum_me_peasants.Name"
+msgid "Desert Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_rum_me_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_rum_me_town_militia.Name"
+msgid "Desert Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_rum_me_town_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_rum_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_rum_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_rum_azabs.Name"
+msgid "Azabs"
+msgstr ""
+
+msgctxt "content.units.wom_rum_azabs.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr ""
+
+msgctxt "content.units.wom_rum_saracen_militia.Name"
+msgid "Saracen Militia"
+msgstr ""
+
+msgctxt "content.units.wom_rum_saracen_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_rum_turkish_archers.Name"
+msgid "Turkish Archers"
+msgstr ""
+
+msgctxt "content.units.wom_rum_turkish_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_rum_turkish_javelinmen.Name"
+msgid "Turkish Javelinmen"
+msgstr ""
+
+msgctxt "content.units.wom_rum_turkish_javelinmen.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_rum_naffatun.Name"
+msgid "Fire Throwers"
+msgstr ""
+
+msgctxt "content.units.wom_rum_naffatun.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_rum_turkish_horse_archers.Name"
+msgid "Turkish Horse Archers"
+msgstr ""
+
+msgctxt "content.units.wom_rum_turkish_horse_archers.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_rum_turkomans.Name"
+msgid "Turkomans"
+msgstr ""
+
+msgctxt "content.units.wom_rum_turkomans.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_rum_sipahi_lancers.Name"
+msgid "Sipahi Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_rum_sipahi_lancers.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_rum_quapukulu.Name"
+msgid "Palace Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_rum_quapukulu.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_rum_kilic_cavalry.Name"
+msgid "Kilic Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_rum_kilic_cavalry.Description"
+msgid "Sword-armed retainers of the sultan's household, mounted on good horses and armoured in mail. They charge with the spear and fight on with the sword when the melee closes."
+msgstr ""
+
+msgctxt "content.units.wom_rum_akinjis.Name"
+msgid "Akinjis"
+msgstr ""
+
+msgctxt "content.units.wom_rum_akinjis.Description"
+msgid "Light horse of the frontier, riding out to raid and skirmish. They shoot from the saddle and flee before a charge; cheap, quick and utterly unsuited to a stand-up fight."
+msgstr ""
+
+msgctxt "content.units.wom_rum_ghazis.Name"
+msgid "Ghazis"
+msgstr ""
+
+msgctxt "content.units.wom_rum_ghazis.Description"
+msgid "Volunteers of the holy war: poor men with an axe, a shield and their faith. They are cheap and eager for plunder, but lightly armoured and quickly broken by steady troops."
+msgstr ""
+
+msgctxt "content.units.wom_fat_me_peasants.Name"
+msgid "Desert Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_fat_me_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_fat_me_town_militia.Name"
+msgid "Desert Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_fat_me_town_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_fat_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_fat_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_fat_kurdish_javelinmen.Name"
+msgid "Kurdish Javelinmen"
+msgstr ""
+
+msgctxt "content.units.wom_fat_kurdish_javelinmen.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_fat_saracen_militia.Name"
+msgid "Saracen Militia"
+msgstr ""
+
+msgctxt "content.units.wom_fat_saracen_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_fat_tabardariyya.Name"
+msgid "Palace Axemen"
+msgstr ""
+
+msgctxt "content.units.wom_fat_tabardariyya.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr ""
+
+msgctxt "content.units.wom_fat_nubian_archers.Name"
+msgid "Nubian Archers"
+msgstr ""
+
+msgctxt "content.units.wom_fat_nubian_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_fat_desert_archers.Name"
+msgid "Desert Archers"
+msgstr ""
+
+msgctxt "content.units.wom_fat_desert_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_fat_me_archer_militia.Name"
+msgid "Desert Archer Militia"
+msgstr ""
+
+msgctxt "content.units.wom_fat_me_archer_militia.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_fat_naffatun.Name"
+msgid "Fire Throwers"
+msgstr ""
+
+msgctxt "content.units.wom_fat_naffatun.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_fat_desert_cavalry.Name"
+msgid "Desert Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_fat_desert_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_fat_arab_cavalry.Name"
+msgid "Arab Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_fat_arab_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_fat_mamluk_archers.Name"
+msgid "Mamluk Archers"
+msgstr ""
+
+msgctxt "content.units.wom_fat_mamluk_archers.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_fat_mamluks.Name"
+msgid "Mamluks"
+msgstr ""
+
+msgctxt "content.units.wom_fat_mamluks.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_fat_royal_mamluks.Name"
+msgid "Royal Mamluks"
+msgstr ""
+
+msgctxt "content.units.wom_fat_royal_mamluks.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_peasants.Name"
+msgid "Desert Peasants"
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_town_militia.Name"
+msgid "Desert Town Militia"
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_town_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr ""
+
+msgctxt "content.units.wom_alm_berber_spearmen.Name"
+msgid "Berber Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_alm_berber_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_alm_lamtuna_spearmen.Name"
+msgid "Lamtuna Spearmen"
+msgstr ""
+
+msgctxt "content.units.wom_alm_lamtuna_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.units.wom_alm_urban_militia.Name"
+msgid "Urban Militia"
+msgstr ""
+
+msgctxt "content.units.wom_alm_urban_militia.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr ""
+
+msgctxt "content.units.wom_alm_desert_archers.Name"
+msgid "Desert Archers"
+msgstr ""
+
+msgctxt "content.units.wom_alm_desert_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_crossbow_militia.Name"
+msgid "Desert Crossbow Militia"
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_crossbow_militia.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_hand_gunners.Name"
+msgid "Handgunners"
+msgstr ""
+
+msgctxt "content.units.wom_alm_me_hand_gunners.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr ""
+
+msgctxt "content.units.wom_alm_desert_cavalry.Name"
+msgid "Desert Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_alm_desert_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_alm_arab_cavalry.Name"
+msgid "Arab Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_alm_arab_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_alm_granadine_jinetes.Name"
+msgid "Granadan Javelin Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_alm_granadine_jinetes.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr ""
+
+msgctxt "content.units.wom_alm_granadine_lancers.Name"
+msgid "Granadan Lancers"
+msgstr ""
+
+msgctxt "content.units.wom_alm_granadine_lancers.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr ""
+
+msgctxt "content.units.wom_alm_christian_guard.Name"
+msgid "Christian Guard"
+msgstr ""
+
+msgctxt "content.units.wom_alm_christian_guard.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr ""
+
+msgctxt "content.units.wom_alm_dismounted_arab_cavalry.Name"
+msgid "Dismounted Arab Cavalry"
+msgstr ""
+
+msgctxt "content.units.wom_alm_dismounted_arab_cavalry.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr ""
+
+msgctxt "content.factions.wom_por.Name"
+msgid "Portugal"
+msgstr ""
+
+msgctxt "content.factions.wom_por.Description"
+msgid "The county of Portugal has become a kingdom in its own right. Its knights and javelinmen hold the Atlantic coast against the Moors, and its ports look west and south along the trade routes."
+msgstr ""
+
+msgctxt "content.units.wom_por_bodyguards.Name"
+msgid "General's Bodyguard"
+msgstr ""
+
+msgctxt "content.units.wom_por_bodyguards.Description"
+msgid "The lord's own war band: armoured knights who stay beside him, carry his banner and throw back whatever threatens his life."
+msgstr ""
+
+msgctxt "content.factions.wom_mil.Name"
+msgid "Milan"
+msgstr ""
+
+msgctxt "content.factions.wom_mil.Description"
+msgid "Milan rules the rich plains of Lombardy with its militia, its pikes and the famous crossbowmen of Genoa. Its wealth buys the best armour and the finest condottieri in Italy."
+msgstr ""
+
+msgctxt "content.units.wom_mil_bodyguards.Name"
+msgid "General's Bodyguard"
+msgstr ""
+
+msgctxt "content.units.wom_mil_bodyguards.Description"
+msgid "The lord's own war band: armoured knights who stay beside him, carry his banner and throw back whatever threatens his life."
+msgstr ""
+
+msgctxt "content.units.wom_rosters_horse_archers.Name"
+msgid "Horse Archers"
+msgstr ""
+
+msgctxt "content.units.wom_rosters_horse_archers.Description"
+msgid "Mounted bowmen who loose their arrows on the move and pull away before the enemy can reach them."
+msgstr ""

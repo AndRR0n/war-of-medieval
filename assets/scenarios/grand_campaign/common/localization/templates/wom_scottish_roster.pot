@@ -1,0 +1,102 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: War of Medieval Scottish Roster 0.1.5\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.units.wom_scottish_roster_highland_rabble.Name"
+msgid "Highland Rabble"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highland_rabble.Description"
+msgid "A cheap and numerous levy of poorly armed clansmen. They are useful for numbers, pursuit and holding ground briefly, but should not be expected to win a prolonged fight."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highland_pikemen.Name"
+msgid "Highland Pikemen"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highland_pikemen.Description"
+msgid "Clan warriors armed with long pikes. They lack armour and shields, relying on reach, aggression and numbers to break cavalry and hold the line."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_noble_highland_archers.Name"
+msgid "Noble Highland Archers"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_noble_highland_archers.Description"
+msgid "Armoured clan archers of noble birth. They shoot with greater confidence, carry swords for melee and can survive far more punishment than common bowmen."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highlanders.Name"
+msgid "Highlanders"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highlanders.Description"
+msgid "Fierce clan infantry armed with great two-handed axes. They charge eagerly and hit hard, but wear no armour and can be broken by a disciplined counterattack."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highland_nobles.Name"
+msgid "Highland Nobles"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highland_nobles.Description"
+msgid "Armoured clan nobles armed with heavy two-handed swords. They are aggressive shock infantry with excellent morale and strong attacks, but have no shields."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_border_horse.Name"
+msgid "Border Horse"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_border_horse.Description"
+msgid "Light mounted spearmen from the border country. They are fast and numerous enough for scouting, flanking and pursuit, but cannot withstand heavy cavalry in a fair fight."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_scots_pike_militia.Name"
+msgid "Scots Pike Militia"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_scots_pike_militia.Description"
+msgid "Town militia trained with long pikes. Their reach and numbers make them a useful early defence against cavalry, though their training, armour and morale are limited."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_noble_pikemen.Name"
+msgid "Noble Pikemen"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_noble_pikemen.Description"
+msgid "Noble clan pikemen in heavy armour. Strong morale and good protection make them the finest Scottish pike formation, though they are expensive and slow to recruit."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highland_archers.Name"
+msgid "Highland Archers"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_highland_archers.Description"
+msgid "Highland bowmen carrying swords and small shields for close defence. Their missiles are modest, but they can fight better than ordinary peasant archers."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_noble_swordsmen.Name"
+msgid "Noble Swordsmen"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_noble_swordsmen.Description"
+msgid "Noble Scottish infantry with swords, large shields and heavy armour. They are resilient all-round heavy infantry and anchor a late Scottish battle line."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_mailed_knights.Name"
+msgid "Mailed Knights"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_mailed_knights.Description"
+msgid "Mounted men-at-arms with spears, swords and shields. They deliver a useful charge and can sustain a melee, making them dependable early heavy cavalry."
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr ""
+
+msgctxt "content.units.wom_scottish_roster_feudal_knights.Description"
+msgid "Feudal Knights are the mainstay of a lord's heavy cavalry: well armoured riders who charge with lances and fight on with swords. They are few in number, but their charge and morale can decide a battle."
+msgstr ""

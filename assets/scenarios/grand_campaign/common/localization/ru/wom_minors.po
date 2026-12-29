@@ -1,0 +1,1592 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: War of Medieval Minors Roster 0.1.5\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "content.units.wom_gwy_llu.Name"
+msgid "Llu"
+msgstr "Ллу (уэльское ополчение)"
+
+msgctxt "content.units.wom_gwy_llu.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_gwy_gwaywyr.Name"
+msgid "Gwaywyr"
+msgstr "Гвайвиры (копейщики)"
+
+msgctxt "content.units.wom_gwy_gwaywyr.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_gwy_saethwyr.Name"
+msgid "Saethwyr"
+msgstr "Сайтвиры (уэльские лучники)"
+
+msgctxt "content.units.wom_gwy_saethwyr.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_gwy_saethwyr_teulu.Name"
+msgid "Saethwyr Teulu"
+msgstr "Сайтвиры Теулу (отборные лучники)"
+
+msgctxt "content.units.wom_gwy_saethwyr_teulu.Description"
+msgid "Hand-picked marksmen of the ruler's own guard. They carry the same bows as other archers but shoot with unusual accuracy."
+msgstr "Отборные стрелки из личной стражи правителя. Луки у них такие же, как у прочих лучников, но бьют они необычайно метко."
+
+msgctxt "content.units.wom_gwy_picellwyr.Name"
+msgid "Picellwyr"
+msgstr "Пикелвиры (метатели дротиков)"
+
+msgctxt "content.units.wom_gwy_picellwyr.Description"
+msgid "Skirmishers with a handful of throwing spears and a light shield. They dart forward, let fly and fall back; in a melee they are wasted."
+msgstr "Застрельщики с охапкой метательных копий и лёгким щитом. Они подскакивают, мечут и отходят; в рукопашной от них мало толку."
+
+msgctxt "content.units.wom_gwy_bwyeillwyr.Name"
+msgid "Bwyeillwyr"
+msgstr "Бвейлвиры (топорники)"
+
+msgctxt "content.units.wom_gwy_bwyeillwyr.Description"
+msgid "Two-handed axes made for splitting shields, helmets and mail. Such blows take time to wind up, and the wielder carries nothing to stop an arrow."
+msgstr "Двуручные топоры, рассчитанные на то, чтобы раскалывать щиты, шлемы и кольчуги. Для замаха нужно время, а прикрыть такого воина от стрел нечем."
+
+msgctxt "content.units.wom_gwy_uchelwyr.Name"
+msgid "Uchelwyr"
+msgstr "Ухелвиры (знатные пешие)"
+
+msgctxt "content.units.wom_gwy_uchelwyr.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_gwy_marchogion.Name"
+msgid "Marchogion"
+msgstr "Мархогионы (лёгкая конница)"
+
+msgctxt "content.units.wom_gwy_marchogion.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_gwy_teulu.Name"
+msgid "Teulu"
+msgstr "Теулу (конная дружина)"
+
+msgctxt "content.units.wom_gwy_teulu.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_gwy_ceithearn.Name"
+msgid "Ceithearn"
+msgstr "Керны (ирландские наёмники)"
+
+msgctxt "content.units.wom_gwy_ceithearn.Description"
+msgid "Skirmishers with a handful of throwing spears and a light shield. They dart forward, let fly and fall back; in a melee they are wasted."
+msgstr "Застрельщики с охапкой метательных копий и лёгким щитом. Они подскакивают, мечут и отходят; в рукопашной от них мало толку."
+
+msgctxt "content.units.wom_gwy_ostmen.Name"
+msgid "Ostmen"
+msgstr "Остмены (скандинавские наёмники)"
+
+msgctxt "content.units.wom_gwy_ostmen.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr "Пехота в броне с древковым оружием и мечами. Ей положено остановить конную атаку, а затем переломить в ближней схватке лучшую вражескую пехоту."
+
+msgctxt "content.units.wom_bar_peasants.Name"
+msgid "Peasants"
+msgstr "Крестьяне"
+
+msgctxt "content.units.wom_bar_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_bar_town_militia.Name"
+msgid "Town Militia"
+msgstr "Городское ополчение"
+
+msgctxt "content.units.wom_bar_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_bar_spear_militia.Name"
+msgid "Spear Militia"
+msgstr "Копейщики-ополченцы"
+
+msgctxt "content.units.wom_bar_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_bar_swordsmen_militia.Name"
+msgid "Swordsmen Militia"
+msgstr "Мечники-ополченцы"
+
+msgctxt "content.units.wom_bar_swordsmen_militia.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr "Пехота в броне с древковым оружием и мечами. Ей положено остановить конную атаку, а затем переломить в ближней схватке лучшую вражескую пехоту."
+
+msgctxt "content.units.wom_bar_crossbow_militia.Name"
+msgid "Crossbow Militia"
+msgstr "Арбалетчики-ополченцы"
+
+msgctxt "content.units.wom_bar_crossbow_militia.Description"
+msgid "Townsmen with a crossbow and just enough drill to shoot in the right direction. Cheap and plentiful, they belong behind a wall of spears."
+msgstr "Горожане с арбалетом, которых едва научили стрелять хотя бы в нужную сторону. Дёшевы и многочисленны, их место — за стеной копий."
+
+msgctxt "content.units.wom_bar_pavise_crossbowmen.Name"
+msgid "Pavise Crossbowmen"
+msgstr "Арбалетчики с павезой"
+
+msgctxt "content.units.wom_bar_pavise_crossbowmen.Description"
+msgid "Crossbowmen who work behind a tall pavise shield. Trading volleys with archers, they will usually outlast their opponents, but they are slow on their feet."
+msgstr "Арбалетчики, работающие из-за высокого щита-павезы. В перестрелке с лучниками они обычно пересиживают противника, зато медленно передвигаются."
+
+msgctxt "content.units.wom_bar_jinetes.Name"
+msgid "Javelin Cavalry"
+msgstr "Конные метатели дротиков"
+
+msgctxt "content.units.wom_bar_jinetes.Description"
+msgid "Light horsemen with javelins. They ride in quickly, throw their darts and turn away before a charge can reach them, wearing heavier cavalry down by degrees."
+msgstr "Лёгкие всадники с дротиками. Они стремительно подскакивают, мечут своё оружие и поворачивают назад раньше, чем их настигнет атака, понемногу изматывая тяжёлую конницу."
+
+msgctxt "content.units.wom_bar_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr "Феодальные рыцари"
+
+msgctxt "content.units.wom_bar_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_bar_chivalric_knights.Name"
+msgid "Noble Knights"
+msgstr "Доблестные рыцари"
+
+msgctxt "content.units.wom_bar_chivalric_knights.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr "Лучшие рыцари, каких сеньор может выставить в поле: дорогая броня, добрые кони и честь рода на кону. Их берегут для решающей минуты."
+
+msgctxt "content.units.wom_bar_dismounted_feudal_knights.Name"
+msgid "Dismounted Feudal Knights"
+msgstr "Спешенные феодальные рыцари"
+
+msgctxt "content.units.wom_bar_dismounted_feudal_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_bar_catalan_crossbowmen.Name"
+msgid "Catalan Crossbowmen"
+msgstr "Каталонские арбалетчики (баллестеры)"
+
+msgctxt "content.units.wom_bar_catalan_crossbowmen.Description"
+msgid "Ballesteros of the Catalan towns, armed with the crossbow and protected by a good shield. Better armoured than most crossbowmen and steady behind a wall, though still slow to reload."
+msgstr "Баллестеры каталонских городов с арбалетом и добрым щитом. Бронированы лучше большинства арбалетчиков и стойки за стеной, но всё так же медленно перезаряжаются."
+
+msgctxt "content.units.wom_bar_catalans.Name"
+msgid "Catalans"
+msgstr "Каталаны"
+
+msgctxt "content.units.wom_bar_catalans.Description"
+msgid "Hardy frontiersmen of the Catalan counties with the javelin: quick on their feet, fierce in the skirmish and fearless in a rough fight."
+msgstr "Закалённые пограничники каталонских графств с дротиком: быстры на ногу, яростны в перестрелке и бесстрашны в лихой схватке."
+
+msgctxt "content.units.wom_pis_peasants.Name"
+msgid "Peasants"
+msgstr "Крестьяне"
+
+msgctxt "content.units.wom_pis_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_pis_italian_militia.Name"
+msgid "Italian Militia"
+msgstr "Итальянское ополчение"
+
+msgctxt "content.units.wom_pis_italian_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_pis_italian_spear_militia.Name"
+msgid "Italian Spear Militia"
+msgstr "Итальянские копейщики-ополченцы"
+
+msgctxt "content.units.wom_pis_italian_spear_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_pis_pike_militia.Name"
+msgid "Pike Militia"
+msgstr "Пикинёры-ополченцы"
+
+msgctxt "content.units.wom_pis_pike_militia.Description"
+msgid "Very long spears carried in close ranks. While the formation keeps its order no horse will charge home; once it breaks, the pikes are useless."
+msgstr "Очень длинные копья в сомкнутых рядах. Пока строй держит равнение, ни один всадник не пойдёт на эту стену; если же она рассыплется, пики становятся бесполезны."
+
+msgctxt "content.units.wom_pis_armored_sergeants.Name"
+msgid "Armoured Sergeants"
+msgstr "Бронированные сержанты"
+
+msgctxt "content.units.wom_pis_armored_sergeants.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_pis_pavise_crossbow_militia.Name"
+msgid "Pavise Crossbow Militia"
+msgstr "Арбалетчики с павезой-ополченцы"
+
+msgctxt "content.units.wom_pis_pavise_crossbow_militia.Description"
+msgid "Crossbowmen who work behind a tall pavise shield. Trading volleys with archers, they will usually outlast their opponents, but they are slow on their feet."
+msgstr "Арбалетчики, работающие из-за высокого щита-павезы. В перестрелке с лучниками они обычно пересиживают противника, зато медленно передвигаются."
+
+msgctxt "content.units.wom_pis_pavise_crossbowmen.Name"
+msgid "Pisan Heavy Crossbowmen"
+msgstr "Тяжёлые арбалетчики Пизы"
+
+msgctxt "content.units.wom_pis_pavise_crossbowmen.Description"
+msgid "The best crossbowmen the Pisan commune can field: armoured, shielded by pavises and drilled to keep shooting under fire."
+msgstr "Лучшие арбалетчики, каких может выставить пизанская коммуна: в броне, за павезами и выученные стрелять под обстрелом."
+
+msgctxt "content.units.wom_pis_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr "Конные сержанты"
+
+msgctxt "content.units.wom_pis_mounted_sergeants.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_pis_italian_cavalry_militia.Name"
+msgid "Italian Cavalry Militia"
+msgstr "Итальянская конница-ополчение"
+
+msgctxt "content.units.wom_pis_italian_cavalry_militia.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_pis_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr "Феодальные рыцари"
+
+msgctxt "content.units.wom_pis_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_pis_broken_lances.Name"
+msgid "Mounted Lancers"
+msgstr "Конные копейщики"
+
+msgctxt "content.units.wom_pis_broken_lances.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_pis_dismounted_italian_maa.Name"
+msgid "Dismounted Italian Men-at-Arms"
+msgstr "Спешенные итальянские оруженосцы"
+
+msgctxt "content.units.wom_pis_dismounted_italian_maa.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_pis_pisan_marines.Name"
+msgid "Pisan Marines"
+msgstr "Морская пехота Пизы"
+
+msgctxt "content.units.wom_pis_pisan_marines.Description"
+msgid "Marines of the Pisan fleet: spearmen with mail, shield and a seaman's hardiness. They defend the ships and form the core of a landing party."
+msgstr "Морская пехота пизанского флота: копейщики в кольчуге, со щитом и морской закалкой. Они защищают корабли и составляют ядро десантного отряда."
+
+msgctxt "content.units.wom_nor_peasants.Name"
+msgid "Peasants"
+msgstr "Крестьяне"
+
+msgctxt "content.units.wom_nor_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_nor_town_militia.Name"
+msgid "Town Militia"
+msgstr "Городское ополчение"
+
+msgctxt "content.units.wom_nor_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_nor_spear_militia.Name"
+msgid "Spear Militia"
+msgstr "Копейщики-ополченцы"
+
+msgctxt "content.units.wom_nor_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_nor_viking_raiders.Name"
+msgid "Berserks"
+msgstr "Берсерки"
+
+msgctxt "content.units.wom_nor_viking_raiders.Description"
+msgid "Norse champions who work themselves into a battle fury before the charge. With a great axe in both hands and no shield they strike hard and fast, but arrows and a steady line will wear them down."
+msgstr "Скандинавские витязи, доводящие себя до боевого исступления перед атакой. С большим топором в обеих руках и без щита они бьют сильно и быстро, но стрелы и стойкий строй их измотают."
+
+msgctxt "content.units.wom_nor_norse_swordsmen.Name"
+msgid "Norse Swordsmen"
+msgstr "Нордские мечники"
+
+msgctxt "content.units.wom_nor_norse_swordsmen.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr "Пехота в броне с древковым оружием и мечами. Ей положено остановить конную атаку, а затем переломить в ближней схватке лучшую вражескую пехоту."
+
+msgctxt "content.units.wom_nor_norse_axemen.Name"
+msgid "Norse Axemen"
+msgstr "Норвежские топорники"
+
+msgctxt "content.units.wom_nor_norse_axemen.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_nor_obudshaer.Name"
+msgid "Halberd Guards"
+msgstr "Алебардисты-стражники"
+
+msgctxt "content.units.wom_nor_obudshaer.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_nor_norse_archers.Name"
+msgid "Norse Archers"
+msgstr "Нордские лучники"
+
+msgctxt "content.units.wom_nor_norse_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_nor_crossbow_militia.Name"
+msgid "Crossbow Militia"
+msgstr "Арбалетчики-ополченцы"
+
+msgctxt "content.units.wom_nor_crossbow_militia.Description"
+msgid "Townsmen with a crossbow and just enough drill to shoot in the right direction. Cheap and plentiful, they belong behind a wall of spears."
+msgstr "Горожане с арбалетом, которых едва научили стрелять хотя бы в нужную сторону. Дёшевы и многочисленны, их место — за стеной копий."
+
+msgctxt "content.units.wom_nor_scouts.Name"
+msgid "Mounted Scouts"
+msgstr "Конные разведчики"
+
+msgctxt "content.units.wom_nor_scouts.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_nor_huscarls.Name"
+msgid "Huscarls"
+msgstr "Хускарлы"
+
+msgctxt "content.units.wom_nor_huscarls.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_nor_dismounted_huscarls.Name"
+msgid "Dismounted Huscarls"
+msgstr "Спешенные хускарлы"
+
+msgctxt "content.units.wom_nor_dismounted_huscarls.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_nor_ulfhednar.Name"
+msgid "Ulfhednar"
+msgstr "Ульвхедны"
+
+msgctxt "content.units.wom_nor_ulfhednar.Description"
+msgid "Wolf-coated warriors of the northern warbands, sworn to the god of the slain. They fight on foot with the great axe, fearless and relentless, but wear no armour and carry no shield."
+msgstr "Воины в волчьих шкурах из северных дружин, посвящённые богу павших. Они сражаются пешими с большим топором — бесстрашно и неотступно, но не носят доспехов и не держат щита."
+
+msgctxt "content.units.wom_swe_peasants.Name"
+msgid "Peasants"
+msgstr "Крестьяне"
+
+msgctxt "content.units.wom_swe_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_swe_town_militia.Name"
+msgid "Town Militia"
+msgstr "Городское ополчение"
+
+msgctxt "content.units.wom_swe_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_swe_spear_militia.Name"
+msgid "Spear Militia"
+msgstr "Копейщики-ополченцы"
+
+msgctxt "content.units.wom_swe_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_swe_norse_swordsmen.Name"
+msgid "Norse Swordsmen"
+msgstr "Нордские мечники"
+
+msgctxt "content.units.wom_swe_norse_swordsmen.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr "Пехота в броне с древковым оружием и мечами. Ей положено остановить конную атаку, а затем переломить в ближней схватке лучшую вражескую пехоту."
+
+msgctxt "content.units.wom_swe_swordstaff_militia.Name"
+msgid "Swordstaff Militia"
+msgstr "Мечники-ополченцы с древковым мечом"
+
+msgctxt "content.units.wom_swe_swordstaff_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_swe_norse_archers.Name"
+msgid "Norse Archers"
+msgstr "Нордские лучники"
+
+msgctxt "content.units.wom_swe_norse_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_swe_crossbow_militia.Name"
+msgid "Crossbow Militia"
+msgstr "Арбалетчики-ополченцы"
+
+msgctxt "content.units.wom_swe_crossbow_militia.Description"
+msgid "Townsmen with a crossbow and just enough drill to shoot in the right direction. Cheap and plentiful, they belong behind a wall of spears."
+msgstr "Горожане с арбалетом, которых едва научили стрелять хотя бы в нужную сторону. Дёшевы и многочисленны, их место — за стеной копий."
+
+msgctxt "content.units.wom_swe_scouts.Name"
+msgid "Scouts"
+msgstr "Разведчики"
+
+msgctxt "content.units.wom_swe_scouts.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_swe_huscarls.Name"
+msgid "Huscarls"
+msgstr "Хускарлы"
+
+msgctxt "content.units.wom_swe_huscarls.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_swe_dismounted_huscarls.Name"
+msgid "Dismounted Huscarls"
+msgstr "Спешенные хускарлы"
+
+msgctxt "content.units.wom_swe_dismounted_huscarls.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_swe_finnish_hunters.Name"
+msgid "Finnish Hunters"
+msgstr "Финские охотники"
+
+msgctxt "content.units.wom_swe_finnish_hunters.Description"
+msgid "Woodland hunters of the eastern forests, skilled with the bow and used to moving unseen. They shoot well but carry no armour or shield, and trained soldiers will beat them in the open."
+msgstr "Лесные охотники восточных чащоб, искусные в стрельбе из лука и привычные к скрытному передвижению. Они метко стреляют, но не имеют ни доспехов, ни щитов и уступают воинам в открытом поле."
+
+msgctxt "content.units.wom_swe_uppsala_temple_warriors.Name"
+msgid "Uppsala Temple Warriors"
+msgstr "Храмовые воины Уппсалы"
+
+msgctxt "content.units.wom_swe_uppsala_temple_warriors.Description"
+msgid "Guards of the great temple at Uppsala, armed with axe and shield and sworn to the old gods. Well armoured and stubborn, they are the finest foot of the Swedish host."
+msgstr "Стражи великого храма в Уппсале с топором и щитом, посвящённые старым богам. Хорошо бронированы и упорны — лучшая пехота шведского войска."
+
+msgctxt "content.units.wom_swe_gutnish_merchant_warriors.Name"
+msgid "Gutnish Merchant Warriors"
+msgstr "Гутнийские купцы-воины"
+
+msgctxt "content.units.wom_swe_gutnish_merchant_warriors.Description"
+msgid "Freeholders of Gotland who trade and fight alike, armed with sword and shield and used to defending their ships and their goods. Steady in a fight, though no household knights."
+msgstr "Свободные люди Готланда, что одинаково привычны к торговле и бою: вооружены мечом и щитом, умеют защитить свои корабли и товар. Стойки в бою, но им далеко до домашних рыцарей."
+
+msgctxt "content.units.wom_sel_me_peasants.Name"
+msgid "Desert Peasants"
+msgstr "Пустынные крестьяне"
+
+msgctxt "content.units.wom_sel_me_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_sel_me_town_militia.Name"
+msgid "Desert Town Militia"
+msgstr "Пустынное городское ополчение"
+
+msgctxt "content.units.wom_sel_me_town_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_sel_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr "Пустынные копейщики-ополченцы"
+
+msgctxt "content.units.wom_sel_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_sel_azabs.Name"
+msgid "Azabs"
+msgstr "Азабы"
+
+msgctxt "content.units.wom_sel_azabs.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_sel_saracen_militia.Name"
+msgid "Saracen Militia"
+msgstr "Сарацинское ополчение"
+
+msgctxt "content.units.wom_sel_saracen_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_sel_turkish_archers.Name"
+msgid "Amir's Archers"
+msgstr "Эмирские лучники"
+
+msgctxt "content.units.wom_sel_turkish_archers.Description"
+msgid "Household archers of the Seljuk amirs, better paid and better equipped than the town levies. Their bows are strong and their nerve steady, though they still wear little armour."
+msgstr "Лучники из дома сельджукских эмиров, лучше оплачены и лучше снаряжены, чем городские ополченцы. Луки у них тугие, а дух стойкий, но доспехов они всё ещё почти не носят."
+
+msgctxt "content.units.wom_sel_turkish_javelinmen.Name"
+msgid "Turkish Javelinmen"
+msgstr "Турецкие метатели дротиков"
+
+msgctxt "content.units.wom_sel_turkish_javelinmen.Description"
+msgid "Skirmishers with a handful of throwing spears and a light shield. They dart forward, let fly and fall back; in a melee they are wasted."
+msgstr "Застрельщики с охапкой метательных копий и лёгким щитом. Они подскакивают, мечут и отходят; в рукопашной от них мало толку."
+
+msgctxt "content.units.wom_sel_turkish_horse_archers.Name"
+msgid "Turkish Horse Archers"
+msgstr "Турецкие конные лучники"
+
+msgctxt "content.units.wom_sel_turkish_horse_archers.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_sel_turkomans.Name"
+msgid "Turkomans"
+msgstr "Туркоманы"
+
+msgctxt "content.units.wom_sel_turkomans.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_sel_sipahis.Name"
+msgid "Sipahis"
+msgstr "Сипахи"
+
+msgctxt "content.units.wom_sel_sipahis.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_sel_sipahi_lancers.Name"
+msgid "Sipahi Lancers"
+msgstr "Сипахи-копейщики"
+
+msgctxt "content.units.wom_sel_sipahi_lancers.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_sel_dismounted_sipahi_lancers.Name"
+msgid "Dismounted Sipahi Lancers"
+msgstr "Спешенные сипахи-копейщики"
+
+msgctxt "content.units.wom_sel_dismounted_sipahi_lancers.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_sel_ghulams.Name"
+msgid "Ghulams"
+msgstr "Гулямы"
+
+msgctxt "content.units.wom_sel_ghulams.Description"
+msgid "Mamluk guards of the Seljuk emirs: slave-soldiers bought young, converted and trained for war. Armoured in mail, sword and shield in hand, they are the elite foot of the sultanate."
+msgstr "Гулямы — невольники-стражи сельджукских эмиров: купленные юнцами, обращённые и обученные войне. В кольчуге, с мечом и щитом они — лучшая пехота султаната."
+
+msgctxt "content.units.wom_ant_peasants.Name"
+msgid "Peasants"
+msgstr "Крестьяне"
+
+msgctxt "content.units.wom_ant_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_ant_sergeant_spearmen.Name"
+msgid "Sergeant Spearmen"
+msgstr "Сержанты-копейщики"
+
+msgctxt "content.units.wom_ant_sergeant_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_ant_peasant_crossbowmen.Name"
+msgid "Peasant Crossbowmen"
+msgstr "Крестьяне-арбалетчики"
+
+msgctxt "content.units.wom_ant_peasant_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr "Арбалетчики: один болт валит закованного в броню воина, но натянуть и зарядить арбалет так долго, что быстрый противник успеет добраться до стрелка раньше следующего выстрела."
+
+msgctxt "content.units.wom_ant_crossbowmen.Name"
+msgid "Crossbowmen"
+msgstr "Арбалетчики"
+
+msgctxt "content.units.wom_ant_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr "Арбалетчики: один болт валит закованного в броню воина, но натянуть и зарядить арбалет так долго, что быстрый противник успеет добраться до стрелка раньше следующего выстрела."
+
+msgctxt "content.units.wom_ant_turkopoles.Name"
+msgid "Turkopoles"
+msgstr "Туркополы"
+
+msgctxt "content.units.wom_ant_turkopoles.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_ant_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr "Феодальные рыцари"
+
+msgctxt "content.units.wom_ant_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_ant_dismounted_feudal_knights.Name"
+msgid "Dismounted Feudal Knights"
+msgstr "Спешенные феодальные рыцари"
+
+msgctxt "content.units.wom_ant_dismounted_feudal_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_ant_crusader_sergeants.Name"
+msgid "Crusader Sergeants"
+msgstr "Сержанты-крестоносцы"
+
+msgctxt "content.units.wom_ant_crusader_sergeants.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_ant_dismounted_crusader_knights.Name"
+msgid "Dismounted Crusader Knights"
+msgstr "Спешенные рыцари-крестоносцы"
+
+msgctxt "content.units.wom_ant_dismounted_crusader_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_ant_chivalric_knights.Name"
+msgid "Norman Knights of Bohemond"
+msgstr "Норманнские рыцари Боэмунда"
+
+msgctxt "content.units.wom_ant_chivalric_knights.Description"
+msgid "The mailed horsemen who followed Bohemond from Normandy to the East: lances levelled, shields locked and a charge that has broken far larger hosts."
+msgstr "Кольчужные всадники, пришедшие с Боэмундом из Нормандии на Восток: копья к бою, щиты сомкнуты, а удар их ломал и куда более многочисленные рати."
+
+msgctxt "content.units.wom_ant_armenian_archers.Name"
+msgid "Armenian Mountain Archers"
+msgstr "Армянские горные лучники"
+
+msgctxt "content.units.wom_ant_armenian_archers.Description"
+msgid "Bowmen of the Cilician hills, used to rough ground and long shots. They carry a small shield but no armour, and should be kept out of the press."
+msgstr "Лучники киликийских предгорий, привычные к пересечённой земле и дальним выстрелам. Они несут небольшой щит, но не носят доспехов, и в свалку их лучше не пускать."
+
+msgctxt "content.units.wom_ant_armenian_cavalry.Name"
+msgid "Armenian Cavalry"
+msgstr "Армянская конница"
+
+msgctxt "content.units.wom_ant_armenian_cavalry.Description"
+msgid "Mounted retainers of the Armenian barons: armoured riders with spear and shield, at home in the hills and steady enough to break a line of foot."
+msgstr "Конные дружинники армянских баронов: бронированные всадники с копьём и щитом, привычные к горам и достаточно стойкие, чтобы опрокинуть строй пехоты."
+
+msgctxt "content.units.wom_ant_syrian_infantry.Name"
+msgid "Syrian Infantry"
+msgstr "Сирийская пехота"
+
+msgctxt "content.units.wom_ant_syrian_infantry.Description"
+msgid "Local spearmen of the Syrian towns, cheap and willing. They hold a shield wall well enough for the price, but their armour is light and their drill is simple."
+msgstr "Местные копейщики сирийских городов — дёшевы и послушны. За свою цену они неплохо держат стену щитов, но броня у них легка, а выучка проста."
+
+msgctxt "content.units.wom_jer_sergeant_spearmen.Name"
+msgid "Sergeant Spearmen"
+msgstr "Сержанты-копейщики"
+
+msgctxt "content.units.wom_jer_sergeant_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_jer_crossbowmen.Name"
+msgid "Crossbowmen"
+msgstr "Арбалетчики"
+
+msgctxt "content.units.wom_jer_crossbowmen.Description"
+msgid "Crossbowmen: one bolt can drop an armoured man at range, yet winding and loading takes so long that a fast enemy may reach them before the next shot."
+msgstr "Арбалетчики: один болт валит закованного в броню воина, но натянуть и зарядить арбалет так долго, что быстрый противник успеет добраться до стрелка раньше следующего выстрела."
+
+msgctxt "content.units.wom_jer_pavise_crossbowmen.Name"
+msgid "Pavise Crossbowmen"
+msgstr "Арбалетчики с павезой"
+
+msgctxt "content.units.wom_jer_pavise_crossbowmen.Description"
+msgid "Crossbowmen who work behind a tall pavise shield. Trading volleys with archers, they will usually outlast their opponents, but they are slow on their feet."
+msgstr "Арбалетчики, работающие из-за высокого щита-павезы. В перестрелке с лучниками они обычно пересиживают противника, зато медленно передвигаются."
+
+msgctxt "content.units.wom_jer_mounted_sergeants.Name"
+msgid "Mounted Sergeants"
+msgstr "Конные сержанты"
+
+msgctxt "content.units.wom_jer_mounted_sergeants.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_jer_turkopoles.Name"
+msgid "Turkopoles"
+msgstr "Туркополы"
+
+msgctxt "content.units.wom_jer_turkopoles.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_jer_feudal_knights.Name"
+msgid "Feudal Knights"
+msgstr "Феодальные рыцари"
+
+msgctxt "content.units.wom_jer_feudal_knights.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_jer_dismounted_feudal_knights.Name"
+msgid "Dismounted Feudal Knights"
+msgstr "Спешенные феодальные рыцари"
+
+msgctxt "content.units.wom_jer_dismounted_feudal_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_jer_crusader_sergeants.Name"
+msgid "Crusader Sergeants"
+msgstr "Сержанты-крестоносцы"
+
+msgctxt "content.units.wom_jer_crusader_sergeants.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_jer_dismounted_crusader_knights.Name"
+msgid "Dismounted Crusader Knights"
+msgstr "Спешенные рыцари-крестоносцы"
+
+msgctxt "content.units.wom_jer_dismounted_crusader_knights.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_jer_chivalric_knights.Name"
+msgid "Knights Templar"
+msgstr "Рыцари Храма"
+
+msgctxt "content.units.wom_jer_chivalric_knights.Description"
+msgid "Soldier-monks of the Temple, vowed to poverty, chastity and war against the infidel. Disciplined, devout and armoured in mail, they are the sharpest edge of the kingdom's host."
+msgstr "Воинствующие монахи Храма, давшие обеты бедности, целомудрия и войны с неверными. Дисциплинированные, набожные и закованные в кольчугу, они — острие войска королевства."
+
+msgctxt "content.units.wom_jer_pilgrim_levy.Name"
+msgid "Pilgrims"
+msgstr "Пилигримы"
+
+msgctxt "content.units.wom_jer_pilgrim_levy.Description"
+msgid "Pilgrims who have taken up arms to defend the Holy City: a motley rabble with pitchforks and clubs, fired by faith but without drill, armour or sense. They fight no better than peasants and run as fast."
+msgstr "Паломники, взявшиеся за оружие ради защиты Святого города: пёстрая толпа с вилами и дубинами, воодушевлённая верой, но без выучки, доспехов и толку. Дерутся они не лучше крестьян и бегут так же быстро."
+
+msgctxt "content.units.wom_jer_bedouin_scouts.Name"
+msgid "Bedouin Scouts"
+msgstr "Бедуинские разведчики"
+
+msgctxt "content.units.wom_jer_bedouin_scouts.Description"
+msgid "Light horsemen of the desert tribes, hired to scout, raid and screen. Their ponies are fast and their spears are light; they cannot stand against heavy horse."
+msgstr "Лёгкие всадники пустынных племён, нанятые для разведки, набегов и охраны флангов. Их кони быстры, копья легки, а против тяжёлой конницы они не устоят."
+
+msgctxt "content.units.wom_pom_ee_peasants.Name"
+msgid "Eastern Peasants"
+msgstr "Восточные крестьяне"
+
+msgctxt "content.units.wom_pom_ee_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_pom_ee_town_militia.Name"
+msgid "Eastern Town Militia"
+msgstr "Восточное городское ополчение"
+
+msgctxt "content.units.wom_pom_ee_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_pom_ee_spear_militia.Name"
+msgid "Eastern Spear Militia"
+msgstr "Восточные копейщики-ополченцы"
+
+msgctxt "content.units.wom_pom_ee_spear_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_pom_ee_spearmen.Name"
+msgid "Eastern Spearmen"
+msgstr "Восточные копейщики"
+
+msgctxt "content.units.wom_pom_ee_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_pom_woodsmen.Name"
+msgid "Woodsmen"
+msgstr "Лесорубы"
+
+msgctxt "content.units.wom_pom_woodsmen.Description"
+msgid "Two-handed axes made for splitting shields, helmets and mail. Such blows take time to wind up, and the wielder carries nothing to stop an arrow."
+msgstr "Двуручные топоры, рассчитанные на то, чтобы раскалывать щиты, шлемы и кольчуги. Для замаха нужно время, а прикрыть такого воина от стрел нечем."
+
+msgctxt "content.units.wom_pom_slav_levies.Name"
+msgid "Slav Levies"
+msgstr "Славянское ополчение"
+
+msgctxt "content.units.wom_pom_slav_levies.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_pom_croat_axemen.Name"
+msgid "Croat Axemen"
+msgstr "Хорватские топорники"
+
+msgctxt "content.units.wom_pom_croat_axemen.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_pom_ee_peasant_archers.Name"
+msgid "Eastern Peasant Archers"
+msgstr "Восточные крестьяне-лучники"
+
+msgctxt "content.units.wom_pom_ee_peasant_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_pom_ee_crossbow_militia.Name"
+msgid "Eastern Crossbow Militia"
+msgstr "Восточные арбалетчики-ополченцы"
+
+msgctxt "content.units.wom_pom_ee_crossbow_militia.Description"
+msgid "Townsmen with a crossbow and just enough drill to shoot in the right direction. Cheap and plentiful, they belong behind a wall of spears."
+msgstr "Горожане с арбалетом, которых едва научили стрелять хотя бы в нужную сторону. Дёшевы и многочисленны, их место — за стеной копий."
+
+msgctxt "content.units.wom_pom_polish_retainers.Name"
+msgid "Polish Retainers"
+msgstr "Польские дружинники"
+
+msgctxt "content.units.wom_pom_polish_retainers.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_pom_sventovit_guard.Name"
+msgid "Sventovit Guard"
+msgstr "Стража Свентовита"
+
+msgctxt "content.units.wom_pom_sventovit_guard.Description"
+msgid "Guards of the great temple of Sventovit at Arkona: axe and shield, mail and the stubborn courage of men who will not see their shrine profaned."
+msgstr "Стражи великого храма Свентовита в Арконе: топор и щит, кольчуга и упорное мужество людей, не дающих осквернить своё святилище."
+
+msgctxt "content.units.wom_pom_vineta_pirates.Name"
+msgid "Vineta Pirates"
+msgstr "Винетские пираты"
+
+msgctxt "content.units.wom_pom_vineta_pirates.Description"
+msgid "Sea raiders of the southern Baltic, the men of the sunken city of Vineta and the Wendish shore: hand axe, shield and a taste for plunder. Light troops, quick to the loot and quick to break."
+msgstr "Морские налётчики южной Балтики, люди затонувшей Винеты и вендского берега: ручной топор, щит и вкус к добыче. Лёгкие воины — скоры на грабёж, но так же скоро ломаются."
+
+msgctxt "content.units.wom_pom_pomor_hunters.Name"
+msgid "Pomeranian Hunters"
+msgstr "Поморские охотники"
+
+msgctxt "content.units.wom_pom_pomor_hunters.Description"
+msgid "Woodland hunters of Pomerania, drawn from the poor of forest hamlets and marshes. They shoot straight with a simple bow, but carry neither armour nor shield."
+msgstr "Лесные охотники Поморья — беднота лесов и топей. Они метко стреляют из простого лука, но не несут ни доспехов, ни щита."
+
+msgctxt "content.units.wom_plt_ee_peasants.Name"
+msgid "Eastern Peasants"
+msgstr "Восточные крестьяне"
+
+msgctxt "content.units.wom_plt_ee_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_plt_ee_town_militia.Name"
+msgid "Eastern Town Militia"
+msgstr "Восточное городское ополчение"
+
+msgctxt "content.units.wom_plt_ee_town_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_plt_ee_spear_militia.Name"
+msgid "Eastern Spear Militia"
+msgstr "Восточные копейщики-ополченцы"
+
+msgctxt "content.units.wom_plt_ee_spear_militia.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_plt_ee_spearmen.Name"
+msgid "Eastern Spearmen"
+msgstr "Восточные копейщики"
+
+msgctxt "content.units.wom_plt_ee_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_plt_woodsmen.Name"
+msgid "Wolf Druzhina"
+msgstr "Волчья дружина"
+
+msgctxt "content.units.wom_plt_woodsmen.Description"
+msgid "The prince's own retinue of Polotsk, sworn to the wolf totem of the Polochane. Young, fearless axemen in light armour who strike first and fast, and carry no shields."
+msgstr "Княжеская дружина Полоцка, связанная с волчьим тотемом полочан. Молодые бесстрашные топорники в лёгком доспехе, что бьют первыми и быстро, а щитов не носят."
+
+msgctxt "content.units.wom_plt_berdiche_axemen.Name"
+msgid "Berdysh Axemen"
+msgstr "Бердышники"
+
+msgctxt "content.units.wom_plt_berdiche_axemen.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_plt_ee_archer_militia.Name"
+msgid "Eastern Archer Militia"
+msgstr "Восточные лучники-ополченцы"
+
+msgctxt "content.units.wom_plt_ee_archer_militia.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_plt_ee_crossbow_militia.Name"
+msgid "Eastern Crossbow Militia"
+msgstr "Восточные арбалетчики-ополченцы"
+
+msgctxt "content.units.wom_plt_ee_crossbow_militia.Description"
+msgid "Townsmen with a crossbow and just enough drill to shoot in the right direction. Cheap and plentiful, they belong behind a wall of spears."
+msgstr "Горожане с арбалетом, которых едва научили стрелять хотя бы в нужную сторону. Дёшевы и многочисленны, их место — за стеной копий."
+
+msgctxt "content.units.wom_plt_ee_cavalry_militia.Name"
+msgid "Eastern Cavalry Militia"
+msgstr "Восточная конница-ополчение"
+
+msgctxt "content.units.wom_plt_ee_cavalry_militia.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_plt_druzhina.Name"
+msgid "Druzhina"
+msgstr "Дружина"
+
+msgctxt "content.units.wom_plt_druzhina.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_plt_tsars_guard.Name"
+msgid "Tsar's Guard"
+msgstr "Царская гвардия"
+
+msgctxt "content.units.wom_plt_tsars_guard.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr "Лучшие рыцари, каких сеньор может выставить в поле: дорогая броня, добрые кони и честь рода на кону. Их берегут для решающей минуты."
+
+msgctxt "content.units.wom_plt_dismounted_druchima.Name"
+msgid "Dismounted Retainers"
+msgstr "Спешенные дружинники"
+
+msgctxt "content.units.wom_plt_dismounted_druchima.Description"
+msgid "Knights who have left their horses behind. Armour and training make them the hard centre of the line: they will not give way, but neither can they chase."
+msgstr "Рыцари, спешившиеся по нужде. Броня и выучка превращают их в твёрдую середину строя: они не отступят, но и погони устроить не смогут."
+
+msgctxt "content.units.wom_plt_lithuanian_archers.Name"
+msgid "Lithuanian Archers"
+msgstr "Литовские лучники"
+
+msgctxt "content.units.wom_plt_lithuanian_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_plt_lithuanian_cavalry.Name"
+msgid "Lithuanian Cavalry"
+msgstr "Литовская конница"
+
+msgctxt "content.units.wom_plt_lithuanian_cavalry.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_cum_cuman_horse_archers.Name"
+msgid "Cuman Horse Archers"
+msgstr "Куманские конные лучники"
+
+msgctxt "content.units.wom_cum_cuman_horse_archers.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_cum_kazaks.Name"
+msgid "Cossacks"
+msgstr "Казаки"
+
+msgctxt "content.units.wom_cum_kazaks.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_cum_magyar_cavalry.Name"
+msgid "Magyar Cavalry"
+msgstr "Мадьярская конница"
+
+msgctxt "content.units.wom_cum_magyar_cavalry.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_cum_mongol_horse_archers.Name"
+msgid "Mongol Horse Archers"
+msgstr "Монгольские конные лучники"
+
+msgctxt "content.units.wom_cum_mongol_horse_archers.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_cum_turkomans.Name"
+msgid "Turkomans"
+msgstr "Туркоманы"
+
+msgctxt "content.units.wom_cum_turkomans.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_cum_alan_light_cavalry.Name"
+msgid "Alan Light Cavalry"
+msgstr "Аланская лёгкая конница"
+
+msgctxt "content.units.wom_cum_alan_light_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_cum_mongol_light_lancers.Name"
+msgid "Mongol Light Lancers"
+msgstr "Монгольские лёгкие копейщики"
+
+msgctxt "content.units.wom_cum_mongol_light_lancers.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_cum_mongol_heavy_lancers.Name"
+msgid "Mongol Heavy Lancers"
+msgstr "Монгольские тяжёлые копейщики"
+
+msgctxt "content.units.wom_cum_mongol_heavy_lancers.Description"
+msgid "The finest knights a lord can put in the field: rich armour, strong horses and the honour of the household at stake. They are kept for the decisive moment."
+msgstr "Лучшие рыцари, каких сеньор может выставить в поле: дорогая броня, добрые кони и честь рода на кону. Их берегут для решающей минуты."
+
+msgctxt "content.units.wom_cum_dismounted_light_lancers.Name"
+msgid "Dismounted Light Lancers"
+msgstr "Спешенные лёгкие копейщики"
+
+msgctxt "content.units.wom_cum_dismounted_light_lancers.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_cum_me_levy_spearmen.Name"
+msgid "Slave Spearmen"
+msgstr "Рабы-копейщики"
+
+msgctxt "content.units.wom_cum_me_levy_spearmen.Description"
+msgid "Slaves and captives of the steppe, armed with spear and shield and driven to war. Cheap and numerous, but unarmoured and without any love for their masters."
+msgstr "Рабы и пленники степи, вооружённые копьём и щитом и погнанные на войну. Дёшевы и многочисленны, но без брони и без всякой любви к своим хозяевам."
+
+msgctxt "content.units.wom_cum_horse_rabble.Name"
+msgid "Horse Rabble"
+msgstr "Конный сброд"
+
+msgctxt "content.units.wom_cum_horse_rabble.Description"
+msgid "The poorest of the camp: shepherds and beggars on shaggy ponies with a spear and a knife. They ride out for plunder and scatter at the first real fight."
+msgstr "Беднейшие в стойбище: пастухи и нищие на лохматых лошадках с копьём и ножом. Они ездят за добычей и разбегаются при первой же настоящей схватке."
+
+msgctxt "content.units.wom_cum_kipchak_nobles.Name"
+msgid "Kipchak Nobles"
+msgstr "Кипчакская знать"
+
+msgctxt "content.units.wom_cum_kipchak_nobles.Description"
+msgid "The khan's own kin and the great beys of the Kipchak horde: lamellar and mail, a heavy horse and a levelled lance. The proudest and the heaviest of the steppe horse."
+msgstr "Родня хана и великие беи кипчакской орды: ламелляр и кольчуга, тяжёлый конь и копьё наперевес. Самая гордая и самая тяжёлая конница степи."
+
+msgctxt "content.units.wom_cum_poor_nomads.Name"
+msgid "Poor Nomads"
+msgstr "Бедные кочевники"
+
+msgctxt "content.units.wom_cum_poor_nomads.Description"
+msgid "The poorest of the aul: herdsmen with a ragged pony, a short bow and a knife. They raid for food, shoot from a distance and scatter at the first charge."
+msgstr "Беднейшие из аула: пастухи с захудалой лошадкой, коротким луком и ножом. Они ходят за добычей, стреляют издали и разбегаются при первой атаке."
+
+msgctxt "content.units.wom_vbg_me_peasants.Name"
+msgid "Desert Peasants"
+msgstr "Пустынные крестьяне"
+
+msgctxt "content.units.wom_vbg_me_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_vbg_me_town_militia.Name"
+msgid "Desert Town Militia"
+msgstr "Пустынное городское ополчение"
+
+msgctxt "content.units.wom_vbg_me_town_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_vbg_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr "Пустынные копейщики-ополченцы"
+
+msgctxt "content.units.wom_vbg_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_vbg_azabs.Name"
+msgid "Azabs"
+msgstr "Азабы"
+
+msgctxt "content.units.wom_vbg_azabs.Description"
+msgid "Halberds, bills and other hooked blades on long shafts. They can drag a rider out of the saddle or cleave through plate, so cavalry fears them; arrows are their weakness."
+msgstr "Алебарды, бердыши и прочие крюкастые лезвия на длинных древках. Ими стаскивают всадника из седла или проламывают латы, поэтому конница их боится; слабость их — стрелы."
+
+msgctxt "content.units.wom_vbg_saracen_militia.Name"
+msgid "Saracen Militia"
+msgstr "Сарацинское ополчение"
+
+msgctxt "content.units.wom_vbg_saracen_militia.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_vbg_turkish_archers.Name"
+msgid "Turkish Archers"
+msgstr "Турецкие лучники"
+
+msgctxt "content.units.wom_vbg_turkish_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_vbg_turkish_horse_archers.Name"
+msgid "Turkish Horse Archers"
+msgstr "Турецкие конные лучники"
+
+msgctxt "content.units.wom_vbg_turkish_horse_archers.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_vbg_turkomans.Name"
+msgid "Turkomans"
+msgstr "Туркоманы"
+
+msgctxt "content.units.wom_vbg_turkomans.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_vbg_sipahis.Name"
+msgid "Sipahis"
+msgstr "Сипахи"
+
+msgctxt "content.units.wom_vbg_sipahis.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_vbg_sipahi_lancers.Name"
+msgid "Sipahi Lancers"
+msgstr "Сипахи-копейщики"
+
+msgctxt "content.units.wom_vbg_sipahi_lancers.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_vbg_kwarizmian_cavalry.Name"
+msgid "Bulgar Lamellar Cavalry"
+msgstr "Булгарская ламеллярная конница"
+
+msgctxt "content.units.wom_vbg_kwarizmian_cavalry.Description"
+msgid "Mounted nobles of Bulgar in lamellar armour, lance and shield: the heavy horse of the Volga state and the guard of its khans."
+msgstr "Конные знатные люди Булгара в ламеллярном доспехе, с копьём и щитом: тяжёлая конница Волжского государства и стража его ханов."
+
+msgctxt "content.units.wom_vbg_forest_hunters.Name"
+msgid "Forest Hunters"
+msgstr "Лесные охотники (мордва и черемисы)"
+
+msgctxt "content.units.wom_vbg_forest_hunters.Description"
+msgid "Mordvin and Cheremis hunters of the Volga forests, tributaries of Bulgar. Good with the bow and used to the woods, with a small shield and a little armour."
+msgstr "Лесные охотники мордвы и черемисов с Волги, данники Булгара. Хорошо владеют луком и привычны к лесу, с небольшим щитом и кое-какой бронёй."
+
+msgctxt "content.units.wom_kha_cuman_horse_archers.Name"
+msgid "Cuman Horse Archers"
+msgstr "Куманские конные лучники"
+
+msgctxt "content.units.wom_kha_cuman_horse_archers.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_kha_alan_light_cavalry.Name"
+msgid "Alan Light Cavalry"
+msgstr "Аланская лёгкая конница"
+
+msgctxt "content.units.wom_kha_alan_light_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_kha_turkomans.Name"
+msgid "Turkomans"
+msgstr "Туркоманы"
+
+msgctxt "content.units.wom_kha_turkomans.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_kha_kazaks.Name"
+msgid "Cossacks"
+msgstr "Казаки"
+
+msgctxt "content.units.wom_kha_kazaks.Description"
+msgid "Riders with composite bows who loose their arrows on the move. Made for hit-and-run fighting, they are a poor choice for a straight clash."
+msgstr "Наездники с составными луками, стреляющие прямо с ходу. Они созданы для того, чтобы кусать и убегать; прямой бой не для них."
+
+msgctxt "content.units.wom_kha_kwarizmian_cavalry.Name"
+msgid "Khwarazmian Cavalry"
+msgstr "Хорезмийская конница"
+
+msgctxt "content.units.wom_kha_kwarizmian_cavalry.Description"
+msgid "A mailed warrior on a trained warhorse. The charge at speed is what he is for; after the lines meet he keeps fighting with sword or mace."
+msgstr "Рыцарь в кольчуге на обученном боевом коне. Всё решает атака на полном скаку; когда строй смешался, он продолжает рубиться мечом или палицей."
+
+msgctxt "content.units.wom_kha_mongol_light_lancers.Name"
+msgid "Mongol Light Lancers"
+msgstr "Монгольские лёгкие копейщики"
+
+msgctxt "content.units.wom_kha_mongol_light_lancers.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_kha_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr "Пустынные копейщики-ополченцы"
+
+msgctxt "content.units.wom_kha_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_kha_s_archer_militia.Name"
+msgid "Khazar Archers"
+msgstr "Хазарские лучники"
+
+msgctxt "content.units.wom_kha_s_archer_militia.Description"
+msgid "Town bowmen of the Khazar lands, levied from the walls of Atil and Samandar. They shoot well enough, but carry no armour and have little stomach for a stand-up fight."
+msgstr "Городские лучники Хазарской земли, набранные со стен Атиля и Самандара. Стреляют они неплохо, но доспехов не носят и стойкого боя не любят."
+
+msgctxt "content.units.wom_kha_rabble.Name"
+msgid "Khazar Rabble"
+msgstr "Хазарский сброд"
+
+msgctxt "content.units.wom_kha_rabble.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_kha_arsiyah.Name"
+msgid "Arsiyah"
+msgstr "Арсия"
+
+msgctxt "content.units.wom_kha_arsiyah.Description"
+msgid "The Arsiyah: Muslim guards of the Khazar khans, hired from Khwarazm and the mountains. Mailed, sword and shield, and loyal to the throne that pays them."
+msgstr "Арсия — мусульманская гвардия хазарских каганов, нанятая из Хорезма и гор. В кольчуге, с мечом и щитом, и верна престолу, который им платит."
+
+msgctxt "content.units.wom_kha_tarkhans.Name"
+msgid "Tarkhans"
+msgstr "Тарханы"
+
+msgctxt "content.units.wom_kha_tarkhans.Description"
+msgid "Tarkhans: the noble commanders and great men of the Khazar realm, mounted on heavy horses with lance and mail. The old cavalry of the kaganate."
+msgstr "Тарханы — знатные военачальники и великие люди Хазарского государства на тяжёлых конях, с копьём и в кольчуге. Старая конница каганата."
+
+msgctxt "content.units.wom_ham_me_peasants.Name"
+msgid "Desert Peasants"
+msgstr "Пустынные крестьяне"
+
+msgctxt "content.units.wom_ham_me_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_ham_me_town_militia.Name"
+msgid "Desert Town Militia"
+msgstr "Пустынное городское ополчение"
+
+msgctxt "content.units.wom_ham_me_town_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_ham_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr "Пустынные копейщики-ополченцы"
+
+msgctxt "content.units.wom_ham_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_ham_berber_spearmen.Name"
+msgid "Berber Spearmen"
+msgstr "Берберские копейщики"
+
+msgctxt "content.units.wom_ham_berber_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_ham_lamtuna_spearmen.Name"
+msgid "Lamtuna Spearmen"
+msgstr "Ламтунские копейщики"
+
+msgctxt "content.units.wom_ham_lamtuna_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_ham_urban_militia.Name"
+msgid "Urban Militia"
+msgstr "Городская милиция"
+
+msgctxt "content.units.wom_ham_urban_militia.Description"
+msgid "Armoured foot with polearms and swords. They are meant to stop a cavalry charge and then break the enemy's best infantry at close quarters."
+msgstr "Пехота в броне с древковым оружием и мечами. Ей положено остановить конную атаку, а затем переломить в ближней схватке лучшую вражескую пехоту."
+
+msgctxt "content.units.wom_ham_desert_archers.Name"
+msgid "Desert Archers"
+msgstr "Пустынные лучники"
+
+msgctxt "content.units.wom_ham_desert_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_ham_me_crossbow_militia.Name"
+msgid "Desert Crossbow Militia"
+msgstr "Пустынные арбалетчики-ополченцы"
+
+msgctxt "content.units.wom_ham_me_crossbow_militia.Description"
+msgid "Townsmen with a crossbow and just enough drill to shoot in the right direction. Cheap and plentiful, they belong behind a wall of spears."
+msgstr "Горожане с арбалетом, которых едва научили стрелять хотя бы в нужную сторону. Дёшевы и многочисленны, их место — за стеной копий."
+
+msgctxt "content.units.wom_ham_desert_cavalry.Name"
+msgid "Zenata Horse Skirmishers"
+msgstr "Зенатские конные метатели"
+
+msgctxt "content.units.wom_ham_desert_cavalry.Description"
+msgid "Zenata horsemen who skirmish on fast ponies, throwing javelins before the enemy can close. Lightly armed and quick to retire, they will not survive a charge in the open."
+msgstr "Зенатские всадники на быстрых лошадках: мечут дротики прежде, чем враг успеет сблизиться. Легко вооружены и быстро отходят, а лобовой атаки в открытом поле не выдержат."
+
+msgctxt "content.units.wom_ham_arab_cavalry.Name"
+msgid "Arab Cavalry"
+msgstr "Арабская конница"
+
+msgctxt "content.units.wom_ham_arab_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_ham_bedouin_cavalry.Name"
+msgid "Bedouin Cavalry"
+msgstr "Бедуинская конница"
+
+msgctxt "content.units.wom_ham_bedouin_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_ham_qalaa_crossbowmen.Name"
+msgid "Qalaa Crossbowmen"
+msgstr "Арбалетчики крепости Калаа"
+
+msgctxt "content.units.wom_ham_qalaa_crossbowmen.Description"
+msgid "Crossbowmen of the Beni Hammad fortresses, drawn from the towns and trained to shoot from the walls. Steady enough behind a parapet, but unarmoured and slow to reload."
+msgstr "Арбалетчики крепостей Бени-Хаммад, набранные в городах и обученные стрельбе со стен. За парапетом они стойки, но не носят доспехов и медленно перезаряжаются."
+
+msgctxt "content.units.wom_zir_me_peasants.Name"
+msgid "Desert Peasants"
+msgstr "Пустынные крестьяне"
+
+msgctxt "content.units.wom_zir_me_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_zir_me_town_militia.Name"
+msgid "Desert Town Militia"
+msgstr "Пустынное городское ополчение"
+
+msgctxt "content.units.wom_zir_me_town_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_zir_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr "Пустынные копейщики-ополченцы"
+
+msgctxt "content.units.wom_zir_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_zir_berber_spearmen.Name"
+msgid "Berber Spearmen"
+msgstr "Берберские копейщики"
+
+msgctxt "content.units.wom_zir_berber_spearmen.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_zir_desert_archers.Name"
+msgid "Desert Archers"
+msgstr "Пустынные лучники"
+
+msgctxt "content.units.wom_zir_desert_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_zir_me_crossbow_militia.Name"
+msgid "Desert Crossbow Militia"
+msgstr "Пустынные арбалетчики-ополченцы"
+
+msgctxt "content.units.wom_zir_me_crossbow_militia.Description"
+msgid "Townsmen with a crossbow and just enough drill to shoot in the right direction. Cheap and plentiful, they belong behind a wall of spears."
+msgstr "Горожане с арбалетом, которых едва научили стрелять хотя бы в нужную сторону. Дёшевы и многочисленны, их место — за стеной копий."
+
+msgctxt "content.units.wom_zir_arab_cavalry.Name"
+msgid "Arab Cavalry"
+msgstr "Арабская конница"
+
+msgctxt "content.units.wom_zir_arab_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_zir_desert_cavalry.Name"
+msgid "Desert Cavalry"
+msgstr "Пустынная конница"
+
+msgctxt "content.units.wom_zir_desert_cavalry.Description"
+msgid "Light horsemen with javelins. They ride in quickly, throw their darts and turn away before a charge can reach them, wearing heavier cavalry down by degrees."
+msgstr "Лёгкие всадники с дротиками. Они стремительно подскакивают, мечут своё оружие и поворачивают назад раньше, чем их настигнет атака, понемногу изматывая тяжёлую конницу."
+
+msgctxt "content.units.wom_zir_bedouin_cavalry.Name"
+msgid "Bedouin Cavalry"
+msgstr "Бедуинская конница"
+
+msgctxt "content.units.wom_zir_bedouin_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_zir_dismounted_arab_cavalry.Name"
+msgid "Dismounted Arab Cavalry"
+msgstr "Спешенные арабские всадники"
+
+msgctxt "content.units.wom_zir_dismounted_arab_cavalry.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
+
+msgctxt "content.units.wom_zir_black_guard.Name"
+msgid "Black Guard"
+msgstr "Чёрная гвардия (абид)"
+
+msgctxt "content.units.wom_zir_black_guard.Description"
+msgid "The abid: slave soldiers of the Berber emirs, drilled for the palace guard and armed with sword and buckler. Brave and steady in a press, though lightly armoured."
+msgstr "Абид — невольники-воины берберских эмиров, выученные для дворцовой стражи и вооружённые мечом и круглым щитом. Храбры и стойки в свалке, но бронированы легко."
+
+msgctxt "content.units.wom_zir_sanhaja_veiled.Name"
+msgid "Sanhaja Veiled Ones"
+msgstr "Закутанные санхаджа"
+
+msgctxt "content.units.wom_zir_sanhaja_veiled.Description"
+msgid "Noble horsemen of the Sanhaja confederation, their faces wrapped in the litham. Well mounted and armed with spear and shield, they are the heavy cavalry of the Maghreb."
+msgstr "Благородные всадники санхаджа с лицами, закутанными в литам. Хорошие кони, копьё и щит — тяжёлая конница Магриба."
+
+msgctxt "content.units.wom_bsu_me_peasants.Name"
+msgid "Desert Peasants"
+msgstr "Пустынные крестьяне"
+
+msgctxt "content.units.wom_bsu_me_peasants.Description"
+msgid "Farmhands and labourers with a club, a hay fork or whatever came to hand. They are cheap and numerous, and nobody should expect them to stand for long."
+msgstr "Батраки и мастеровые с дубиной, вилами или чем пришлось. Они дёшевы и многочисленны, и ждать от них долгой стойкости не стоит."
+
+msgctxt "content.units.wom_bsu_me_town_militia.Name"
+msgid "Desert Town Militia"
+msgstr "Пустынное городское ополчение"
+
+msgctxt "content.units.wom_bsu_me_town_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_bsu_me_spear_militia.Name"
+msgid "Desert Spear Militia"
+msgstr "Пустынные копейщики-ополченцы"
+
+msgctxt "content.units.wom_bsu_me_spear_militia.Description"
+msgid "Citizen soldiers with spear and shield. They make a decent hedge of points, though their order breaks quickly when trained troops press them."
+msgstr "Горожане с копьём и щитом. Из них получается неплохая щетина острых наконечников, но под натиском обученных войск их порядок ломается быстро."
+
+msgctxt "content.units.wom_bsu_desert_archers.Name"
+msgid "Desert Archers"
+msgstr "Пустынные лучники"
+
+msgctxt "content.units.wom_bsu_desert_archers.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_bsu_me_archer_militia.Name"
+msgid "Desert Archer Militia"
+msgstr "Пустынные лучники-ополченцы"
+
+msgctxt "content.units.wom_bsu_me_archer_militia.Description"
+msgid "Bowmen who do their killing at a distance. Their volleys punish slow or crowded formations, but once the enemy is among them they have little to offer in a fight."
+msgstr "Лучники: их работа — убивать издалека. Залпы расстраивают медленные или скученные отряды, но, когда враг оказывается рядом, в рукопашной они почти ничего не могут."
+
+msgctxt "content.units.wom_bsu_me_crossbow_militia.Name"
+msgid "Desert Crossbow Militia"
+msgstr "Пустынные арбалетчики-ополченцы"
+
+msgctxt "content.units.wom_bsu_me_crossbow_militia.Description"
+msgid "Townsmen with a crossbow and just enough drill to shoot in the right direction. Cheap and plentiful, they belong behind a wall of spears."
+msgstr "Горожане с арбалетом, которых едва научили стрелять хотя бы в нужную сторону. Дёшевы и многочисленны, их место — за стеной копий."
+
+msgctxt "content.units.wom_bsu_desert_cavalry.Name"
+msgid "Desert Cavalry"
+msgstr "Пустынная конница"
+
+msgctxt "content.units.wom_bsu_desert_cavalry.Description"
+msgid "Light horsemen with javelins. They ride in quickly, throw their darts and turn away before a charge can reach them, wearing heavier cavalry down by degrees."
+msgstr "Лёгкие всадники с дротиками. Они стремительно подскакивают, мечут своё оружие и поворачивают назад раньше, чем их настигнет атака, понемногу изматывая тяжёлую конницу."
+
+msgctxt "content.units.wom_bsu_arab_cavalry.Name"
+msgid "Arab Cavalry"
+msgstr "Арабская конница"
+
+msgctxt "content.units.wom_bsu_arab_cavalry.Description"
+msgid "Riders on fast, unarmoured ponies, used for scouting, screening the army, running down fugitives and raids. Against a steady wall of infantry they are wasted."
+msgstr "Всадники на быстрых небронированных лошадках: разведка, заслон, погоня за беглецами и набеги. Против стойкой стены пехоты они бесполезны."
+
+msgctxt "content.units.wom_bsu_bedouin_cavalry.Name"
+msgid "Raider Horsemen"
+msgstr "Всадники-налётчики"
+
+msgctxt "content.units.wom_bsu_bedouin_cavalry.Description"
+msgid "Tribal horsemen who live for the raid: fast ponies, a light spear and a shield, and no stomach for a stand-up fight against mailed horse."
+msgstr "Племенные всадники, живущие набегом: быстрые кони, лёгкое копьё и щит, но стойкого боя против кольчужной конницы они не выдержат."
+
+msgctxt "content.units.wom_bsu_bedouin_camel_riders.Name"
+msgid "Bedouin Camel Riders"
+msgstr "Бедуинские наездники на верблюдах"
+
+msgctxt "content.units.wom_bsu_bedouin_camel_riders.Description"
+msgid "Riders on camels with bows. Their mounts' smell spooks horses that are not used to it, and they keep up a loose, harassing fire from a distance."
+msgstr "Наездники на верблюдах с луками. Запах их животных пугает непривычных лошадей, а сами они издали ведут неторопливый, но докучливый огонь."
+
+msgctxt "content.units.wom_bsu_dismounted_arab_cavalry.Name"
+msgid "Dismounted Arab Cavalry"
+msgstr "Спешенные арабские всадники"
+
+msgctxt "content.units.wom_bsu_dismounted_arab_cavalry.Description"
+msgid "Paid spearmen in mail behind solid shields. They are the reliable line infantry: they hold, they do not chase, and the rest of the army leans on them."
+msgstr "Наёмные копейщики в кольчугах и с крепкими щитами. Это надёжная линейная пехота: держат строй, не гонятся за бегущими, и на них опирается всё остальное войско."
