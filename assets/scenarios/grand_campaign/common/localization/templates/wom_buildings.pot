@@ -115,14 +115,6 @@ msgctxt "content.buildings.wom_kings_stables.Description"
 msgid "The royal stud: every warhorse in the realm answers to it."
 msgstr ""
 
-msgctxt "content.buildings.wom_buaile.Name"
-msgid "Buaile"
-msgstr ""
-
-msgctxt "content.buildings.wom_buaile.Description"
-msgid "Summer pasture where the clan's small horses graze and riders learn to skirmish from the saddle."
-msgstr ""
-
 msgctxt "content.buildings.wom_marcach.Name"
 msgid "Marcach"
 msgstr ""
@@ -139,12 +131,44 @@ msgctxt "content.buildings.wom_rian.Description"
 msgid "A great horse enclosure for mounted javelinmen, who can sting and then run down a broken foe."
 msgstr ""
 
-msgctxt "content.buildings.wom_buanacht.Name"
-msgid "Buanacht"
+msgctxt "content.buildings.wom_rian_mor.Name"
+msgid "Rian Mór"
 msgstr ""
 
-msgctxt "content.buildings.wom_buanacht.Description"
-msgid "The right of billeting: the chief keeps a household of fighting men, fed from the land."
+msgctxt "content.buildings.wom_rian_mor.Description"
+msgid "The great horse enclosures of the province, where the king's riders and their mounts are kept ready for war."
+msgstr ""
+
+msgctxt "content.buildings.wom_buanacht_bheag.Name"
+msgid "Buanacht Bheag"
+msgstr ""
+
+msgctxt "content.buildings.wom_buanacht_bheag.Description"
+msgid "The chief's right of billeting a small household guard, fed from the land and ready at his call."
+msgstr ""
+
+msgctxt "content.buildings.wom_buanacht_mhor.Name"
+msgid "Buanacht Mhór"
+msgstr ""
+
+msgctxt "content.buildings.wom_buanacht_mhor.Description"
+msgid "A great billet where the chief keeps a full warband, its hall ringing with feasting and war-talk."
+msgstr ""
+
+msgctxt "content.buildings.wom_fian.Name"
+msgid "Fian"
+msgstr ""
+
+msgctxt "content.buildings.wom_fian.Description"
+msgid "A standing band of picked fighting men, kept in arms the year round and quartered on the province."
+msgstr ""
+
+msgctxt "content.buildings.wom_fiann_rioga.Name"
+msgid "Fiann Ríoga"
+msgstr ""
+
+msgctxt "content.buildings.wom_fiann_rioga.Description"
+msgid "The king's own warrior band, the finest household troops in the province, mustered in his great hall."
 msgstr ""
 
 msgctxt "content.buildings.wom_rath.Name"
@@ -203,6 +227,22 @@ msgctxt "content.buildings.wom_baile_mor.Description"
 msgid "A wealthy townland of many clachans, whose surplus feeds the chief's hall and the chosen band."
 msgstr ""
 
+msgctxt "content.buildings.wom_baile_ri.Name"
+msgid "Baile Rí"
+msgstr ""
+
+msgctxt "content.buildings.wom_baile_ri.Description"
+msgid "A royal townland of the kings, whose granaries feed a whole province and the warband it keeps."
+msgstr ""
+
+msgctxt "content.buildings.wom_ard_bhaile.Name"
+msgid "Ard-Bhaile"
+msgstr ""
+
+msgctxt "content.buildings.wom_ard_bhaile.Description"
+msgid "The chief seat of the province, whose demesne feeds the king's household, his poets and his army."
+msgstr ""
+
 msgctxt "content.buildings.wom_oenach.Name"
 msgid "Óenach"
 msgstr ""
@@ -227,6 +267,14 @@ msgctxt "content.buildings.wom_aonach_mor.Description"
 msgid "The great assembly of the province, where foreign crossbowmen and their weapons are hired."
 msgstr ""
 
+msgctxt "content.buildings.wom_aonach_rioga.Name"
+msgid "Aonach Ríoga"
+msgstr ""
+
+msgctxt "content.buildings.wom_aonach_rioga.Description"
+msgid "The king's fair, where the whole province trades and the finest foreign arms are bought for his warband."
+msgstr ""
+
 msgctxt "content.buildings.wom_longphort.Name"
 msgid "Longphort"
 msgstr ""
@@ -241,6 +289,14 @@ msgstr ""
 
 msgctxt "content.buildings.wom_cuan.Description"
 msgid "A deep harbour with quays and warehouses. Irish Sea shipping thrives here, and bigger vessels are fitted out at its yards."
+msgstr ""
+
+msgctxt "content.buildings.wom_mor_chuan.Name"
+msgid "Mór-Chuan"
+msgstr ""
+
+msgctxt "content.buildings.wom_mor_chuan.Description"
+msgid "A great trade harbour with tall cranes, cogs from every sea and warehouses full of foreign goods."
 msgstr ""
 
 msgctxt "content.buildings.wom_cosan.Name"

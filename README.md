@@ -7,9 +7,12 @@ heraldry and a procedural 3D unit model pipeline.
 ## What is in it
 
 - 36 playable factions, each with a semi-historical 1100 AD roster (10-15 units),
-  its own recruitment chain and unique units.
+  its own recruitment chain and unique units (482 units, 480 recruitment gates).
 - Unit recruitment locked behind buildings; buildings locked behind settlement
   development level.
+- A single balance model (v0.4) shared by every faction: unit sizes on a role
+  ladder, cost and upkeep (30-45% of cost) derived from a unit's tier, role, size
+  and stats, and a matching campaign auto-resolve strength.
 - Two scenarios: **Grand Campaign** (the main 36-faction map) and **Realms
   Divided** (the same lands split into 42 smaller realms).
 - Own models (bodies, weapons, shields) and heraldry for the new factions.

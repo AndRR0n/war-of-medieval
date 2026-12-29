@@ -117,14 +117,6 @@ msgctxt "content.buildings.wom_kings_stables.Description"
 msgid "The royal stud: every warhorse in the realm answers to it."
 msgstr "Королевский завод: все боевые кони страны числятся здесь."
 
-msgctxt "content.buildings.wom_buaile.Name"
-msgid "Buaile"
-msgstr "Буале (летнее пастбище)"
-
-msgctxt "content.buildings.wom_buaile.Description"
-msgid "Summer pasture where the clan's small horses graze and riders learn to skirmish from the saddle."
-msgstr "Летнее пастбище, где пасутся низкорослые кони клана, а всадники учатся перестрелке с седла."
-
 msgctxt "content.buildings.wom_marcach.Name"
 msgid "Marcach"
 msgstr "Марках (выпасы всадников)"
@@ -141,13 +133,45 @@ msgctxt "content.buildings.wom_rian.Description"
 msgid "A great horse enclosure for mounted javelinmen, who can sting and then run down a broken foe."
 msgstr "Большой конский загон для конных дротикометателей, что жалят и добивают бегущего врага."
 
-msgctxt "content.buildings.wom_buanacht.Name"
-msgid "Buanacht"
-msgstr "Буанахт (постой дружины)"
+msgctxt "content.buildings.wom_rian_mor.Name"
+msgid "Rian Mór"
+msgstr "Риан Мор (большой конный загон)"
 
-msgctxt "content.buildings.wom_buanacht.Description"
-msgid "The right of billeting: the chief keeps a household of fighting men, fed from the land."
-msgstr "Право постоя: вождь держит при себе отряд дружинников на кормлении от земли."
+msgctxt "content.buildings.wom_rian_mor.Description"
+msgid "The great horse enclosures of the province, where the king's riders and their mounts are kept ready for war."
+msgstr "Большие конные загоны провинции, где держат наготове к войне королевских всадников и их коней."
+
+msgctxt "content.buildings.wom_buanacht_bheag.Name"
+msgid "Buanacht Bheag"
+msgstr "Буанахт Бег (малый постой)"
+
+msgctxt "content.buildings.wom_buanacht_bheag.Description"
+msgid "The chief's right of billeting a small household guard, fed from the land and ready at his call."
+msgstr "Право вождя держать малую домовую стражу на кормлении от земли, готовую по его зову."
+
+msgctxt "content.buildings.wom_buanacht_mhor.Name"
+msgid "Buanacht Mhór"
+msgstr "Буанахт Мор (большой постой)"
+
+msgctxt "content.buildings.wom_buanacht_mhor.Description"
+msgid "A great billet where the chief keeps a full warband, its hall ringing with feasting and war-talk."
+msgstr "Большой постой, где вождь держит целую дружину, а её чертог полон пиров и речей о войне."
+
+msgctxt "content.buildings.wom_fian.Name"
+msgid "Fian"
+msgstr "Фиан (боевая ватага)"
+
+msgctxt "content.buildings.wom_fian.Description"
+msgid "A standing band of picked fighting men, kept in arms the year round and quartered on the province."
+msgstr "Постоянная ватага отборных бойцов, что круглый год при оружии и стоит на постое по провинции."
+
+msgctxt "content.buildings.wom_fiann_rioga.Name"
+msgid "Fiann Ríoga"
+msgstr "Фиан Риога (королевская ватага)"
+
+msgctxt "content.buildings.wom_fiann_rioga.Description"
+msgid "The king's own warrior band, the finest household troops in the province, mustered in his great hall."
+msgstr "Собственная боевая ватага короля, лучшая домовая дружина провинции, собираемая в его великом чертоге."
 
 msgctxt "content.buildings.wom_rath.Name"
 msgid "Ráth"
@@ -205,6 +229,22 @@ msgctxt "content.buildings.wom_baile_mor.Description"
 msgid "A wealthy townland of many clachans, whose surplus feeds the chief's hall and the chosen band."
 msgstr "Богатый туат из многих клаханов, чьи излишки кормят чертог вождя и отборную дружину."
 
+msgctxt "content.buildings.wom_baile_ri.Name"
+msgid "Baile Rí"
+msgstr "Бале Ри (королевский туат)"
+
+msgctxt "content.buildings.wom_baile_ri.Description"
+msgid "A royal townland of the kings, whose granaries feed a whole province and the warband it keeps."
+msgstr "Королевский туат королей, чьи житницы кормят целую провинцию и её постоянную дружину."
+
+msgctxt "content.buildings.wom_ard_bhaile.Name"
+msgid "Ard-Bhaile"
+msgstr "Ард-Бале (столица туата)"
+
+msgctxt "content.buildings.wom_ard_bhaile.Description"
+msgid "The chief seat of the province, whose demesne feeds the king's household, his poets and his army."
+msgstr "Главное седалище провинции, где королевский домен кормит его двор, поэтов и войско."
+
 msgctxt "content.buildings.wom_oenach.Name"
 msgid "Óenach"
 msgstr "Энах (народное собрание)"
@@ -229,6 +269,14 @@ msgctxt "content.buildings.wom_aonach_mor.Description"
 msgid "The great assembly of the province, where foreign crossbowmen and their weapons are hired."
 msgstr "Великое собрание провинции, где нанимают чужеземных арбалетчиков и их оружие."
 
+msgctxt "content.buildings.wom_aonach_rioga.Name"
+msgid "Aonach Ríoga"
+msgstr "Энах Риога (королевский торг)"
+
+msgctxt "content.buildings.wom_aonach_rioga.Description"
+msgid "The king's fair, where the whole province trades and the finest foreign arms are bought for his warband."
+msgstr "Королевский торг, где торгует вся провинция и покупают лучшее чужеземное оружие для его дружины."
+
 msgctxt "content.buildings.wom_longphort.Name"
 msgid "Longphort"
 msgstr "Лонгфорт (порт-крепость)"
@@ -244,6 +292,14 @@ msgstr "Куан (большая гавань)"
 msgctxt "content.buildings.wom_cuan.Description"
 msgid "A deep harbour with quays and warehouses. Irish Sea shipping thrives here, and bigger vessels are fitted out at its yards."
 msgstr "Глубокая гавань с причалами и складами, где процветает торговля Ирландского моря и оснащают большие корабли."
+
+msgctxt "content.buildings.wom_mor_chuan.Name"
+msgid "Mór-Chuan"
+msgstr "Мор-Куан (великая гавань)"
+
+msgctxt "content.buildings.wom_mor_chuan.Description"
+msgid "A great trade harbour with tall cranes, cogs from every sea and warehouses full of foreign goods."
+msgstr "Большая торговая гавань с высокими кранами, кораблями со всех морей и складами заморских товаров."
 
 msgctxt "content.buildings.wom_cosan.Name"
 msgid "Cosán"
