@@ -34,8 +34,6 @@ Alternatively, subscribe to the Steam Workshop version.
 ## Repository contents
 
 This repository holds the mod itself (`mod.jsonc`, `preview.jpg`, `assets/`).
-The generators, design notes and tooling used to build it live in a separate
-repository.
 
 ## Licence
 
